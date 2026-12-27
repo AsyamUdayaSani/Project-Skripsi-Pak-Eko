@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/raspitampan/skripsi_ws_asyam/install/bspline_deskew/lib/bspline_deskew/bspline_deskew_node", line 33, in <module>
+    sys.exit(load_entry_point('bspline-deskew==0.1.0', 'console_scripts', 'bspline_deskew_node')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/raspitampan/skripsi_ws_asyam/install/bspline_deskew/lib/python3.12/site-packages/bspline_deskew/bspline_deskew_node.py", line 2205, in main
+    node = BSplineDeskewNode()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/raspitampan/skripsi_ws_asyam/install/bspline_deskew/lib/python3.12/site-packages/bspline_deskew/bspline_deskew_node.py", line 1490, in __init__
+    raise ValueError('Parameter tidak valid: ' + '; '.join(_errs))
+ValueError: Parameter tidak valid: dt_knot=0.0 harus > 0
+[ros2run]: Process exited with failure 1

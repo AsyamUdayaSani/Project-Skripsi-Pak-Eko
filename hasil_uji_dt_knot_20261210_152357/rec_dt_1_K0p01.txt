@@ -1,0 +1,17 @@
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796891038.568343461] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796891038.568363628] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1796891038.574362275] [rosbag2_recorder]: Starting recording to '/home/raspitampan/skripsi_ws_asyam/hasil_uji_dt_knot_20261210_152357/out_dt_1_K0p01'
+[INFO] [1796891038.576752504] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796891038.576900507] [rosbag2_recorder]: Recording...
+[INFO] [1796891038.576776042] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1796891038.951946344] [rosbag2_recorder]: Subscribed to topic '/point_cloud_deskewed'
+[INFO] [1796891038.954301794] [rosbag2_recorder]: Subscribed to topic '/bspline/perf'
+[INFO] [1796891038.955410518] [rosbag2_recorder]: Subscribed to topic '/bspline/status'
+[INFO] [1796891038.956471130] [rosbag2_recorder]: Subscribed to topic '/point_cloud_raw'
+[INFO] [1796891038.956548576] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1796891038.956571058] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1796891104.373149942] [rosbag2_recorder]: Pausing recording.
+[INFO] [1796891104.373309205] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796891104.379502858] [rosbag2_recorder]: Recording stopped
+[INFO] [1796891104.382532174] [rosbag2_recorder]: Event publisher thread: Exited

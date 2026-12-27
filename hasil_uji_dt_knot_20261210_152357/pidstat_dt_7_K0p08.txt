@@ -1,0 +1,385 @@
+Linux 6.8.0-1068-raspi (raspitampan-desktop) 	12/10/2026 	_aarch64_	(4 CPU)
+
+03:30:47 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:48 PM  1000     24283   61.76    7.84    0.00    0.00   69.61     1  bspline_deskew_
+
+03:30:47 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:48 PM  1000     24283  10691.18      0.00  828044   72392   0.89  bspline_deskew_
+
+03:30:48 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:49 PM  1000     24283    0.00    1.00    0.00    0.00    1.00     1  bspline_deskew_
+
+03:30:48 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:49 PM  1000     24283      1.00      0.00  893580   72392   0.89  bspline_deskew_
+
+03:30:49 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+
+03:30:49 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:30:50 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+
+03:30:50 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:30:51 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:52 PM  1000     24283    8.00    0.00    0.00    0.00    8.00     3  bspline_deskew_
+
+03:30:51 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:52 PM  1000     24283     72.00      0.00  959760   72904   0.90  bspline_deskew_
+
+03:30:52 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:53 PM  1000     24283   19.00    0.00    0.00    0.00   19.00     3  bspline_deskew_
+
+03:30:52 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:53 PM  1000     24283      2.00      0.00  959760   72904   0.90  bspline_deskew_
+
+03:30:53 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:54 PM  1000     24283   19.00    0.00    0.00    0.00   19.00     1  bspline_deskew_
+
+03:30:53 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:54 PM  1000     24283      3.00      0.00  959760   72904   0.90  bspline_deskew_
+
+03:30:54 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:55 PM  1000     24283   26.00    1.00    0.00    0.00   27.00     3  bspline_deskew_
+
+03:30:54 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:55 PM  1000     24283    217.00      0.00  959760   74568   0.92  bspline_deskew_
+
+03:30:55 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:56 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     0  bspline_deskew_
+
+03:30:55 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:56 PM  1000     24283     20.00      0.00  959760   74696   0.92  bspline_deskew_
+
+03:30:56 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:57 PM  1000     24283   34.00    1.00    0.00    0.00   35.00     1  bspline_deskew_
+
+03:30:56 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:57 PM  1000     24283     11.00      0.00  959760   74824   0.92  bspline_deskew_
+
+03:30:57 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:58 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     2  bspline_deskew_
+
+03:30:57 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:58 PM  1000     24283     15.00      0.00  959760   74824   0.92  bspline_deskew_
+
+03:30:58 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:30:59 PM  1000     24283   33.00    1.00    0.00    0.00   34.00     3  bspline_deskew_
+
+03:30:58 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:30:59 PM  1000     24283      4.00      0.00  959760   74952   0.92  bspline_deskew_
+
+03:30:59 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:00 PM  1000     24283   30.00    2.00    0.00    0.00   32.00     1  bspline_deskew_
+
+03:30:59 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:00 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:01 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     3  bspline_deskew_
+
+03:31:00 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:01 PM  1000     24283     14.00      0.00  959760   74952   0.92  bspline_deskew_
+
+03:31:01 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:02 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     2  bspline_deskew_
+
+03:31:01 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:02 PM  1000     24283      5.00      0.00  959760   74952   0.92  bspline_deskew_
+
+03:31:02 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:03 PM  1000     24283   31.00    2.00    0.00    0.00   33.00     3  bspline_deskew_
+
+03:31:02 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:03 PM  1000     24283     10.00      0.00  959760   75080   0.92  bspline_deskew_
+
+03:31:03 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:04 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     1  bspline_deskew_
+
+03:31:03 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:04 PM  1000     24283      2.00      0.00  959760   75080   0.92  bspline_deskew_
+
+03:31:04 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:05 PM  1000     24283   33.00    1.00    0.00    0.00   34.00     1  bspline_deskew_
+
+03:31:04 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:05 PM  1000     24283      7.00      0.00  959760   75080   0.92  bspline_deskew_
+
+03:31:05 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:06 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     3  bspline_deskew_
+
+03:31:05 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:06 PM  1000     24283      1.00      0.00  959760   75080   0.92  bspline_deskew_
+
+03:31:06 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:07 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     2  bspline_deskew_
+
+03:31:06 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:07 PM  1000     24283     10.00      0.00  959760   75208   0.93  bspline_deskew_
+
+03:31:07 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:08 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     1  bspline_deskew_
+
+03:31:07 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:08 PM  1000     24283      1.00      0.00  959760   75208   0.93  bspline_deskew_
+
+03:31:08 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:09 PM  1000     24283   33.00    1.00    0.00    0.00   34.00     1  bspline_deskew_
+
+03:31:08 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:09 PM  1000     24283    111.00      0.00  959760   75244   0.93  bspline_deskew_
+
+03:31:09 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:10 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     1  bspline_deskew_
+
+03:31:09 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:10 PM  1000     24283    124.00      0.00  959760   75200   0.93  bspline_deskew_
+
+03:31:10 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:11 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     3  bspline_deskew_
+
+03:31:10 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:11 PM  1000     24283    234.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:11 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:12 PM  1000     24283   33.00    1.00    0.00    0.00   34.00     3  bspline_deskew_
+
+03:31:11 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:12 PM  1000     24283      2.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:12 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:13 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     3  bspline_deskew_
+
+03:31:12 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:13 PM  1000     24283      4.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:13 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:14 PM  1000     24283   33.00    1.00    0.00    1.00   34.00     3  bspline_deskew_
+
+03:31:13 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:14 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:14 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:15 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     2  bspline_deskew_
+
+03:31:14 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:15 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:15 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:16 PM  1000     24283   33.00    0.00    0.00    0.00   33.00     1  bspline_deskew_
+
+03:31:15 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:16 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:17 PM  1000     24283   33.00    2.00    0.00    0.00   35.00     3  bspline_deskew_
+
+03:31:16 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:17 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:17 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:18 PM  1000     24283   32.00    0.00    0.00    0.00   32.00     1  bspline_deskew_
+
+03:31:17 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:18 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:18 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:19 PM  1000     24283   33.00    2.00    0.00    0.00   35.00     1  bspline_deskew_
+
+03:31:18 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:19 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:19 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:20 PM  1000     24283   33.00    0.00    0.00    0.00   33.00     1  bspline_deskew_
+
+03:31:19 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:20 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:21 PM  1000     24283   33.00    2.00    0.00    0.00   35.00     2  bspline_deskew_
+
+03:31:20 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:21 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:21 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:22 PM  1000     24283   31.00    0.00    0.00    0.00   31.00     1  bspline_deskew_
+
+03:31:21 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:22 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:23 PM  1000     24283   32.00    2.00    0.00    0.00   34.00     1  bspline_deskew_
+
+03:31:22 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:23 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:23 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:24 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     3  bspline_deskew_
+
+03:31:23 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:24 PM  1000     24283      2.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:24 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:25 PM  1000     24283   32.00    2.00    0.00    0.00   34.00     2  bspline_deskew_
+
+03:31:24 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:25 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:25 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:26 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     2  bspline_deskew_
+
+03:31:25 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:26 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:26 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:27 PM  1000     24283   32.00    0.00    0.00    0.00   32.00     2  bspline_deskew_
+
+03:31:26 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:27 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:28 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     2  bspline_deskew_
+
+03:31:27 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:28 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:29 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     0  bspline_deskew_
+
+03:31:28 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:29 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:29 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:30 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     0  bspline_deskew_
+
+03:31:29 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:30 PM  1000     24283      5.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:30 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:31 PM  1000     24283   33.00    0.00    0.00    0.00   33.00     3  bspline_deskew_
+
+03:31:30 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:31 PM  1000     24283      6.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:31 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:32 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     2  bspline_deskew_
+
+03:31:31 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:32 PM  1000     24283      1.00      0.00  959760   75324   0.93  bspline_deskew_
+
+03:31:32 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:33 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     3  bspline_deskew_
+
+03:31:32 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:33 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:34 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     3  bspline_deskew_
+
+03:31:33 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:34 PM  1000     24283    579.00      0.00  959760   75412   0.93  bspline_deskew_
+
+03:31:34 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:35 PM  1000     24283   33.00    1.00    0.00    0.00   34.00     0  bspline_deskew_
+
+03:31:34 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:35 PM  1000     24283      2.00      0.00  959760   74952   0.92  bspline_deskew_
+
+03:31:35 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:36 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     0  bspline_deskew_
+
+03:31:35 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:36 PM  1000     24283    233.00      0.00  959760   75364   0.93  bspline_deskew_
+
+03:31:36 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:37 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     0  bspline_deskew_
+
+03:31:36 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:37 PM  1000     24283    243.00      0.00  959760   75420   0.93  bspline_deskew_
+
+03:31:37 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:38 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     3  bspline_deskew_
+
+03:31:37 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:38 PM  1000     24283      1.00      0.00  959760   75420   0.93  bspline_deskew_
+
+03:31:38 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:39 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     3  bspline_deskew_
+
+03:31:38 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:39 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:40 PM  1000     24283   32.00    2.00    0.00    0.00   34.00     0  bspline_deskew_
+
+03:31:39 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:40 PM  1000     24283      1.00      0.00  959760   75420   0.93  bspline_deskew_
+
+03:31:40 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:41 PM  1000     24283   32.00    0.00    0.00    0.00   32.00     2  bspline_deskew_
+
+03:31:40 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:41 PM  1000     24283      2.00      0.00  959760   75420   0.93  bspline_deskew_
+
+03:31:41 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:42 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     0  bspline_deskew_
+
+03:31:41 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:42 PM  1000     24283      1.00      0.00  959760   75420   0.93  bspline_deskew_
+
+03:31:42 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:43 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     2  bspline_deskew_
+
+03:31:42 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:43 PM  1000     24283      1.00      0.00  959760   75420   0.93  bspline_deskew_
+
+03:31:43 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:44 PM  1000     24283   30.00    2.00    0.00    0.00   32.00     2  bspline_deskew_
+
+03:31:43 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:44 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:45 PM  1000     24283   33.00    1.00    0.00    0.00   34.00     0  bspline_deskew_
+
+03:31:44 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:45 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:46 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     3  bspline_deskew_
+
+03:31:45 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:46 PM  1000     24283      1.00      0.00  959760   75420   0.93  bspline_deskew_
+
+03:31:46 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:47 PM  1000     24283   33.00    0.00    0.00    1.00   33.00     2  bspline_deskew_
+
+03:31:46 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:47 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:48 PM  1000     24283   31.00    1.00    0.00    0.00   32.00     3  bspline_deskew_
+
+03:31:47 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:48 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:49 PM  1000     24283   32.00    2.00    0.00    0.00   34.00     2  bspline_deskew_
+
+03:31:48 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:49 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:50 PM  1000     24283   32.00    1.00    0.00    0.00   33.00     3  bspline_deskew_
+
+03:31:49 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+03:31:50 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:51 PM  1000     24283    8.00    0.00    0.00    0.00    8.00     2  bspline_deskew_
+
+03:31:50 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:51 PM  1000     24283      1.00      0.00  959656   75420   0.93  bspline_deskew_
+
+03:31:51 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:52 PM  1000     24283    2.00    0.00    0.00    0.00    2.00     2  bspline_deskew_
+
+03:31:51 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:31:52 PM  1000     24283      0.00      0.00  959116   75420   0.93  bspline_deskew_
+
+03:31:52 PM   UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+03:31:53 PM  1000     24283    1.00    0.00    0.00    0.00    1.00     2  bspline_deskew_
+
+03:31:52 PM   UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+
+
+Average:      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+Average:     1000     24283   28.85    1.01    0.00    0.03   29.87     -  bspline_deskew_
+
+Average:      UID       PID  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+Average:     1000     24283    194.85      0.00  954735   74977   0.92  bspline_deskew_

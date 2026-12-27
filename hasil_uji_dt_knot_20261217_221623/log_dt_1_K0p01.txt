@@ -1,0 +1,451 @@
+[INFO] [1797520584.889826372] [bspline_deskew_node]: BSplineDeskewNode dimulai. dt_knot=10ms, max_iter=3, stepper_axis=y, use_worker=True
+[WARN] [1797520591.436849889] [bspline_deskew_node]: Scan dilewati: STEPPER_NOT_COVERING_START
+[WARN] [1797520591.543378230] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.90 < 2.5
+[INFO] [1797520593.397485236] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.7 p95=4.2 p99=6.6 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=23.8 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-11.4 med=-8.2 p95=-1.5 p99=-1.0 max=-0.8
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=13.5 med=17.1 p95=23.5 p99=24.0 max=24.2
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-8984109213.6 med=-10.4 p95=0.6 p99=1.6 max=1.6
+rate_hz lidar=9.91 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=10 stepper=25
+cpu_pct=7 rss_mb=76 period_ms=102.1
+counters scans_rx=20 scans_done=20 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=20 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=19
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520593.578256953] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520595.364833348] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=2.9 med=2.7 p95=3.7 p99=6.0 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=23.8 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-13.9 med=-18.1 p95=-1.1 p99=-0.2 max=0.2
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.4 med=6.0 p95=23.7 p99=24.1 max=24.2
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-4514627750.6 med=-10.5 p95=0.7 p99=1.6 max=1.6
+rate_hz lidar=9.97 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=11 stepper=25
+cpu_pct=23 rss_mb=76 period_ms=102.0
+counters scans_rx=40 scans_done=40 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=40 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=39
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520595.689399905] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520597.360033559] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=2.9 med=2.7 p95=3.8 p99=5.3 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=23.3 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-14.4 med=-19.0 p95=-0.1 p99=0.5 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=9.3 med=5.5 p95=23.9 p99=24.5 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.6 med=-10.5 p95=0.5 p99=1.5 max=1.5
+rate_hz lidar=9.99 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=10 stepper=25
+cpu_pct=23 rss_mb=76 period_ms=102.0
+counters scans_rx=60 scans_done=60 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=60 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=59
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520597.762576883] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.91 < 2.5
+[INFO] [1797520599.360059862] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.7 p95=4.0 p99=4.9 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=23.8 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-15.4 med=-18.8 p95=-0.8 p99=0.4 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=8.6 med=5.8 p95=23.7 p99=24.3 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.7 med=-10.6 p95=0.4 p99=1.4 max=1.5
+rate_hz lidar=9.99 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=80 scans_done=80 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=80 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=79
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520599.856147341] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520601.376362818] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=2.9 med=2.7 p95=4.0 p99=4.3 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.0 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-15.9 med=-18.5 p95=-0.8 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=8.3 med=6.0 p95=23.5 p99=24.2 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.8 med=-10.8 p95=0.3 p99=1.3 max=1.3
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=100 scans_done=100 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=100 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=99
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520601.871196997] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.91 < 2.5
+[INFO] [1797520603.372473390] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.2 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-16.2 med=-18.4 p95=-1.1 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=8.2 med=6.5 p95=23.4 p99=24.2 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.6 med=-10.8 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=120 scans_done=120 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=120 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=119
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520603.960923765] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.91 < 2.5
+[INFO] [1797520605.372262525] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=2.9 med=2.7 p95=4.0 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.3 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-16.1 med=-17.7 p95=-1.3 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=8.3 med=7.0 p95=23.0 p99=24.2 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.3 med=-10.0 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=140 scans_done=140 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=140 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=139
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520606.071018127] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520607.371906171] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=2.9 med=2.7 p95=3.9 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.4 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-16.0 med=-17.4 p95=-1.5 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=8.5 med=7.5 p95=22.3 p99=24.2 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.1 med=-10.0 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=160 scans_done=160 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=160 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=159
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520608.071987701] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.91 < 2.5
+[INFO] [1797520609.369545970] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.4 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-15.8 med=-16.9 p95=-1.7 p99=0.2 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=8.8 med=7.9 p95=21.2 p99=24.2 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.1 med=-10.2 p95=0.9 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=180 scans_done=180 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=180 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=179
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520610.160637016] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520611.365921861] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.5 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-15.1 med=-16.3 p95=-2.0 p99=0.2 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=9.5 med=8.6 p95=21.2 p99=24.2 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.3 med=-10.2 p95=0.8 p99=1.6 max=1.7
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=200 scans_done=200 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=200 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=199
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520612.269248334] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520613.270765313] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.6 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-14.3 med=-15.6 p95=-1.9 p99=0.2 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.3 med=9.0 p95=22.3 p99=24.1 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.4 med=-10.4 p95=0.7 p99=1.6 max=1.7
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=220 scans_done=220 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=219 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=218 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520614.359665071] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520615.270510333] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.6 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-13.6 med=-15.0 p95=-1.6 p99=0.1 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=11.1 med=9.6 p95=23.0 p99=24.2 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.4 med=-10.5 p95=0.6 p99=1.6 max=1.6
+rate_hz lidar=10.12 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=240 scans_done=240 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=239 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=238 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520616.436274071] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.91 < 2.5
+[INFO] [1797520617.267925192] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.3 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.5 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-13.0 med=-14.5 p95=-1.3 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=11.6 med=10.1 p95=23.4 p99=24.3 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.6 med=-10.6 p95=0.5 p99=1.5 max=1.6
+rate_hz lidar=10.12 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=260 scans_done=260 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=259 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=258 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520618.464473317] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=1.00 < 2.5
+[INFO] [1797520619.264714064] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.3 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.5 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-12.6 med=-14.0 p95=-1.1 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=11.9 med=10.5 p95=23.5 p99=24.6 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.7 med=-10.7 p95=0.4 p99=1.3 max=1.4
+rate_hz lidar=10.12 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.1
+counters scans_rx=280 scans_done=280 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=279 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=278 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520620.536222574] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520621.242608819] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.3 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.3 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-12.5 med=-13.9 p95=-0.8 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=11.9 med=10.4 p95=23.7 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.8 med=-10.8 p95=0.3 p99=1.3 max=1.3
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=11 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.1
+counters scans_rx=300 scans_done=300 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=299 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=298 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520622.571718022] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520623.260673251] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.3 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.2 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-12.5 med=-13.9 p95=-0.7 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=11.8 med=10.2 p95=23.8 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.6 med=-10.8 p95=0.3 p99=1.5 max=1.6
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=23 rss_mb=76 period_ms=102.1
+counters scans_rx=320 scans_done=320 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=319 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=318 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520624.642475937] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520625.236695017] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.3 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.3 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-12.7 med=-14.3 p95=-0.6 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=11.6 med=9.9 p95=23.9 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.4 med=-10.1 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=340 scans_done=340 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=339 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=338 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520626.736122784] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520627.240278610] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.3 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.3 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-13.1 med=-15.0 p95=-0.6 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=11.3 med=9.5 p95=23.9 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.2 med=-10.1 p95=0.9 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=360 scans_done=360 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=359 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=358 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520628.845693864] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520629.239936032] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.3 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.3 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-13.3 med=-15.5 p95=-0.7 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=11.1 med=8.9 p95=23.8 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.2 med=-10.2 p95=0.9 p99=1.6 max=1.7
+rate_hz lidar=10.01 imu=100.4 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=23 rss_mb=76 period_ms=102.0
+counters scans_rx=380 scans_done=380 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=379 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=378 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520630.846027045] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520631.237075405] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.4 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-13.6 med=-15.8 p95=-0.8 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.8 med=8.7 p95=23.8 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.3 med=-10.3 p95=0.8 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=400 scans_done=400 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=399 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=398 NO_VALID_RAYS=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520632.141951237] [bspline_deskew_node]: Scan dilewati: SCAN_BAD_ANGLE
+[WARN] [1797520632.936000820] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.91 < 2.5
+[INFO] [1797520633.142581715] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.4 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-13.9 med=-16.2 p95=-0.8 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.6 med=8.3 p95=23.8 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.3 med=-10.4 p95=0.7 p99=1.6 max=1.7
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=420 scans_done=420 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=419 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=417 NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520635.045603991] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.91 < 2.5
+[INFO] [1797520635.142872309] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.4 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-14.0 med=-16.3 p95=-0.8 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.4 med=8.3 p95=23.8 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.4 med=-10.5 p95=0.6 p99=1.6 max=1.6
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=440 scans_done=440 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=439 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=437 NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520637.137048170] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.91 < 2.5
+[INFO] [1797520637.141018665] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.5 med=25.0 p95=25.0 p99=25.0 max=25.1
+transport_ms: mean=-14.2 med=-16.4 p95=-0.8 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.3 med=8.3 p95=23.7 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.6 med=-10.6 p95=0.5 p99=1.5 max=1.5
+rate_hz lidar=10.11 imu=100.4 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=460 scans_done=460 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=459 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=457 NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[INFO] [1797520639.139701138] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.5 med=25.0 p95=25.0 p99=25.0 max=25.1
+transport_ms: mean=-14.2 med=-16.3 p95=-0.8 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.3 med=8.3 p95=23.7 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.7 med=-10.7 p95=0.3 p99=1.3 max=1.4
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=23 rss_mb=76 period_ms=102.0
+counters scans_rx=480 scans_done=480 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=479 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=477 NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520639.246690791] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520641.136422150] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.2 max=7.2
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.5 med=25.0 p95=25.0 p99=25.0 max=25.1
+transport_ms: mean=-14.3 med=-16.2 p95=-1.1 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.3 med=8.5 p95=23.5 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.7 med=-10.8 p95=0.3 p99=1.3 max=1.7
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=11 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.0
+counters scans_rx=500 scans_done=500 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=499 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=497 NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520641.336590817] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520643.135396935] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=3.9 p99=4.2 max=4.3
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.6 med=25.0 p95=25.0 p99=25.0 max=25.1
+transport_ms: mean=-14.3 med=-16.0 p95=-1.1 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.3 med=8.7 p95=23.4 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.5 med=-10.7 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.1
+counters scans_rx=520 scans_done=520 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=519 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=517 NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520643.445669817] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520645.152161163] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.2 max=4.3
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.6 med=25.0 p95=25.0 p99=25.0 max=25.1
+transport_ms: mean=-14.2 med=-15.7 p95=-1.2 p99=0.3 max=0.7
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.4 med=9.0 p95=23.4 p99=24.8 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.3 med=-10.0 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=24 rss_mb=76 period_ms=102.1
+counters scans_rx=540 scans_done=540 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=539 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=537 NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+[WARN] [1797520645.534697278] [bspline_deskew_node]: Deskew dilewati (raw tetap terbit): data/DOF=0.92 < 2.5
+[INFO] [1797520651.878911579] [bspline_deskew_node]: Node berhenti. Scan diterima=560 diproses=559 OK=0
+proc_ms: mean=3.0 med=2.8 p95=4.0 p99=4.2 max=4.3
+opt_ms: mean=0.0 med=0.0 p95=0.0 p99=0.0 max=0.0
+queue_ms: mean=24.7 med=25.0 p95=25.0 p99=25.0 max=25.1
+transport_ms: mean=-14.1 med=-15.4 p95=-1.3 p99=0.0 max=0.3
+e2e_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_start_ms: mean=nan med=nan p95=nan p99=nan max=nan
+e2e_raw_ms: mean=10.6 med=9.5 p95=23.2 p99=24.7 max=24.9
+pub_ms: mean=nan med=nan p95=nan p99=nan max=nan
+imu_lag_ms: mean=-10.2 med=-10.1 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=8 rss_mb=76 period_ms=102.1
+counters scans_rx=560 scans_done=559 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=558 ok=0 imu_nostamp=0 imu_nonmono=0 pending_now=1
+non-OK reasons STEPPER_NOT_COVERING_START=1 DATA_INSUFFICIENT_FOR_DOF=556 NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=False computational_ok=False deskew_valid_ok=False valid_rate=nan reasons=NO_DATA
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423

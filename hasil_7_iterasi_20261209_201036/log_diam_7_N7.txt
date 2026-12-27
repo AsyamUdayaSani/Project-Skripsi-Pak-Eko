@@ -1,0 +1,1007 @@
+[INFO] [1796872091.650523415] [bspline_deskew_node]: BSplineDeskewNode dimulai. dt_knot=60ms, max_iter=7, stepper_axis=y, use_worker=True
+[INFO] [1796872098.134307713] [bspline_deskew_node]: [OK] Deskewing selesai: 431 titik, proc=8.4ms (opt=2.3ms), e2e(akuisisi->publish)=9.8ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872098.136426922] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872098.244568834] [bspline_deskew_node]: [OK] Deskewing selesai: 434 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=15.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872098.318925270] [bspline_deskew_node]: [OK] Deskewing selesai: 448 titik, proc=7.4ms (opt=1.8ms), e2e(akuisisi->publish)=4.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872098.412299810] [bspline_deskew_node]: [OK] Deskewing selesai: 462 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=2.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872098.524189158] [bspline_deskew_node]: [OK] Deskewing selesai: 483 titik, proc=7.2ms (opt=2.0ms), e2e(akuisisi->publish)=7.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872098.615270914] [bspline_deskew_node]: [OK] Deskewing selesai: 472 titik, proc=7.1ms (opt=1.8ms), e2e(akuisisi->publish)=5.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872098.746105553] [bspline_deskew_node]: [OK] Deskewing selesai: 474 titik, proc=8.1ms (opt=1.9ms), e2e(akuisisi->publish)=20.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872098.838597887] [bspline_deskew_node]: [OK] Deskewing selesai: 473 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=18.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872098.950495642] [bspline_deskew_node]: [OK] Deskewing selesai: 480 titik, proc=8.4ms (opt=1.9ms), e2e(akuisisi->publish)=41.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.042112400] [bspline_deskew_node]: [OK] Deskewing selesai: 472 titik, proc=7.6ms (opt=2.9ms), e2e(akuisisi->publish)=6.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.134889124] [bspline_deskew_node]: [OK] Deskewing selesai: 480 titik, proc=6.8ms (opt=1.8ms), e2e(akuisisi->publish)=4.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.245235894] [bspline_deskew_node]: [OK] Deskewing selesai: 490 titik, proc=7.3ms (opt=1.8ms), e2e(akuisisi->publish)=2.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.338622842] [bspline_deskew_node]: [OK] Deskewing selesai: 454 titik, proc=7.7ms (opt=2.3ms), e2e(akuisisi->publish)=0.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.467931699] [bspline_deskew_node]: [OK] Deskewing selesai: 478 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=23.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.560732774] [bspline_deskew_node]: [OK] Deskewing selesai: 471 titik, proc=8.2ms (opt=2.0ms), e2e(akuisisi->publish)=21.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.672001361] [bspline_deskew_node]: [OK] Deskewing selesai: 489 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=19.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.764929086] [bspline_deskew_node]: [OK] Deskewing selesai: 486 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=17.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.877259694] [bspline_deskew_node]: [OK] Deskewing selesai: 463 titik, proc=8.3ms (opt=1.9ms), e2e(akuisisi->publish)=48.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872099.968521136] [bspline_deskew_node]: [OK] Deskewing selesai: 475 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=20.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.060944785] [bspline_deskew_node]: [OK] Deskewing selesai: 461 titik, proc=7.7ms (opt=2.0ms), e2e(akuisisi->publish)=18.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.068458898] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.8 med=12.5 p95=14.6 p99=15.3 max=15.5
+opt_ms: mean=2.0 med=1.9 p95=2.4 p99=2.8 max=2.9
+queue_ms: mean=25.0 med=25.0 p95=25.0 p99=25.0 max=25.0
+transport_ms: mean=-12.1 med=-8.9 p95=-2.0 p99=-1.6 max=-1.5
+e2e_ms: mean=15.4 med=16.3 p95=42.0 p99=46.8 max=48.0
+e2e_start_ms: mean=115.1 med=117.5 p95=141.7 p99=142.8 max=143.1
+e2e_raw_ms: mean=12.9 med=16.1 p95=23.0 p99=23.4 max=23.5
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.4 med=-10.4 p95=0.6 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=10 stepper=25
+cpu_pct=14 rss_mb=77 period_ms=102.1
+counters scans_rx=20 scans_done=20 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=20 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872100.173434931] [bspline_deskew_node]: [OK] Deskewing selesai: 475 titik, proc=7.9ms (opt=3.2ms), e2e(akuisisi->publish)=24.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.265017097] [bspline_deskew_node]: [OK] Deskewing selesai: 482 titik, proc=7.9ms (opt=2.0ms), e2e(akuisisi->publish)=22.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.387104342] [bspline_deskew_node]: [OK] Deskewing selesai: 494 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=45.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.451541917] [bspline_deskew_node]: [OK] Deskewing selesai: 476 titik, proc=9.2ms (opt=2.0ms), e2e(akuisisi->publish)=25.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.560435109] [bspline_deskew_node]: [OK] Deskewing selesai: 471 titik, proc=6.4ms (opt=2.0ms), e2e(akuisisi->publish)=23.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.634844285] [bspline_deskew_node]: [OK] Deskewing selesai: 483 titik, proc=7.5ms (opt=1.8ms), e2e(akuisisi->publish)=4.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.746318947] [bspline_deskew_node]: [OK] Deskewing selesai: 471 titik, proc=7.3ms (opt=1.9ms), e2e(akuisisi->publish)=2.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.839816006] [bspline_deskew_node]: [OK] Deskewing selesai: 489 titik, proc=6.4ms (opt=2.0ms), e2e(akuisisi->publish)=0.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872100.952565171] [bspline_deskew_node]: [OK] Deskewing selesai: 501 titik, proc=8.4ms (opt=2.0ms), e2e(akuisisi->publish)=31.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872101.043085575] [bspline_deskew_node]: [OK] Deskewing selesai: 477 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=4.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872101.140137588] [bspline_deskew_node]: [OK] Deskewing selesai: 492 titik, proc=6.5ms (opt=2.0ms), e2e(akuisisi->publish)=2.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872101.250483469] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=11.1ms (opt=5.3ms), e2e(akuisisi->publish)=32.6ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872101.341937541] [bspline_deskew_node]: [OK] Deskewing selesai: 495 titik, proc=9.3ms (opt=3.8ms), e2e(akuisisi->publish)=5.5ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872101.454215927] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=11.4ms (opt=4.1ms), e2e(akuisisi->publish)=28.4ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872101.544511256] [bspline_deskew_node]: [OK] Deskewing selesai: 497 titik, proc=9.2ms (opt=3.6ms), e2e(akuisisi->publish)=1.2ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872101.636060698] [bspline_deskew_node]: [OK] Deskewing selesai: 501 titik, proc=8.0ms (opt=2.3ms), e2e(akuisisi->publish)=7.3ms, opt=lm iter=1 cost_opt=0.0000
+[INFO] [1796872101.749854274] [bspline_deskew_node]: [OK] Deskewing selesai: 492 titik, proc=9.6ms (opt=4.8ms), e2e(akuisisi->publish)=5.2ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872101.840090121] [bspline_deskew_node]: [OK] Deskewing selesai: 485 titik, proc=6.7ms (opt=2.4ms), e2e(akuisisi->publish)=2.9ms, opt=lm iter=1 cost_opt=0.0000
+[INFO] [1796872101.940727198] [bspline_deskew_node]: [OK] Deskewing selesai: 491 titik, proc=6.9ms (opt=2.3ms), e2e(akuisisi->publish)=0.8ms, opt=lm iter=1 cost_opt=0.0000
+[INFO] [1796872102.063738001] [bspline_deskew_node]: [OK] Deskewing selesai: 494 titik, proc=9.7ms (opt=3.9ms), e2e(akuisisi->publish)=23.9ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872102.069520220] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=13.1 med=12.7 p95=15.5 p99=16.2 max=16.3
+opt_ms: mean=2.4 med=2.0 p95=4.1 p99=5.1 max=5.3
+queue_ms: mean=25.0 med=25.0 p95=25.0 p99=40.3 max=50.0
+transport_ms: mean=-13.7 med=-17.6 p95=-1.1 p99=-0.2 max=0.3
+e2e_ms: mean=15.0 med=12.7 p95=41.8 p99=46.9 max=48.0
+e2e_start_ms: mean=114.5 med=112.8 p95=141.7 p99=145.3 max=146.8
+e2e_raw_ms: mean=11.3 med=6.9 p95=23.9 p99=37.0 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.5 med=-10.5 p95=0.5 p99=1.6 max=1.6
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=11 stepper=25
+cpu_pct=33 rss_mb=77 period_ms=102.0
+counters scans_rx=40 scans_done=40 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=40 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872102.140077868] [bspline_deskew_node]: [OK] Deskewing selesai: 498 titik, proc=6.7ms (opt=2.3ms), e2e(akuisisi->publish)=4.6ms, opt=lm iter=1 cost_opt=0.0000
+[INFO] [1796872102.250368174] [bspline_deskew_node]: [OK] Deskewing selesai: 504 titik, proc=11.0ms (opt=4.1ms), e2e(akuisisi->publish)=27.3ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872102.340125409] [bspline_deskew_node]: [OK] Deskewing selesai: 484 titik, proc=8.6ms (opt=2.4ms), e2e(akuisisi->publish)=0.3ms, opt=lm iter=1 cost_opt=0.0000
+[INFO] [1796872102.469176635] [bspline_deskew_node]: [OK] Deskewing selesai: 494 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=23.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872102.544106553] [bspline_deskew_node]: [OK] Deskewing selesai: 476 titik, proc=8.6ms (opt=3.5ms), e2e(akuisisi->publish)=4.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872102.635105087] [bspline_deskew_node]: [OK] Deskewing selesai: 476 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=2.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872102.765096075] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=24.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872102.839468659] [bspline_deskew_node]: [OK] Deskewing selesai: 483 titik, proc=7.3ms (opt=1.7ms), e2e(akuisisi->publish)=5.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872102.935194335] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=3.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872103.043065117] [bspline_deskew_node]: [OK] Deskewing selesai: 482 titik, proc=7.5ms (opt=1.8ms), e2e(akuisisi->publish)=1.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872103.174498830] [bspline_deskew_node]: [OK] Deskewing selesai: 492 titik, proc=7.8ms (opt=3.0ms), e2e(akuisisi->publish)=24.2ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872103.177722024] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872103.247820355] [bspline_deskew_node]: [OK] Deskewing selesai: 487 titik, proc=6.4ms (opt=2.0ms), e2e(akuisisi->publish)=4.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872103.339323298] [bspline_deskew_node]: [OK] Deskewing selesai: 488 titik, proc=7.2ms (opt=1.8ms), e2e(akuisisi->publish)=2.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872103.451970685] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=8.8ms (opt=2.0ms), e2e(akuisisi->publish)=25.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872103.543411480] [bspline_deskew_node]: [OK] Deskewing selesai: 494 titik, proc=7.7ms (opt=2.9ms), e2e(akuisisi->publish)=6.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872103.635034645] [bspline_deskew_node]: [OK] Deskewing selesai: 488 titik, proc=6.1ms (opt=1.8ms), e2e(akuisisi->publish)=4.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872103.748032885] [bspline_deskew_node]: [OK] Deskewing selesai: 488 titik, proc=6.4ms (opt=2.0ms), e2e(akuisisi->publish)=2.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872103.838695548] [bspline_deskew_node]: [OK] Deskewing selesai: 496 titik, proc=7.3ms (opt=1.8ms), e2e(akuisisi->publish)=8.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872103.953294440] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=9.6ms (opt=2.2ms), e2e(akuisisi->publish)=31.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.042884656] [bspline_deskew_node]: [OK] Deskewing selesai: 491 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=4.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.049160691] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=13.0 med=12.6 p95=15.2 p99=16.1 max=16.3
+opt_ms: mean=2.3 med=2.0 p95=4.1 p99=5.0 max=5.3
+queue_ms: mean=24.6 med=25.0 p95=25.0 p99=35.3 max=50.0
+transport_ms: mean=-14.8 med=-19.1 p95=-0.8 p99=0.3 max=0.3
+e2e_ms: mean=13.6 med=6.9 p95=33.1 p99=46.4 max=48.0
+e2e_start_ms: mean=112.9 med=106.4 p95=133.3 p99=144.6 max=146.8
+e2e_raw_ms: mean=9.8 med=5.5 p95=24.2 p99=33.2 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.5 med=-10.5 p95=0.5 p99=1.5 max=1.5
+rate_hz lidar=10.02 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=10 stepper=25
+cpu_pct=33 rss_mb=77 period_ms=102.0
+counters scans_rx=60 scans_done=60 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=60 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872104.135336082] [bspline_deskew_node]: [OK] Deskewing selesai: 489 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=9.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.246936763] [bspline_deskew_node]: [OK] Deskewing selesai: 503 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=7.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.339849654] [bspline_deskew_node]: [OK] Deskewing selesai: 508 titik, proc=8.4ms (opt=2.0ms), e2e(akuisisi->publish)=5.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.452798949] [bspline_deskew_node]: [OK] Deskewing selesai: 514 titik, proc=9.0ms (opt=2.0ms), e2e(akuisisi->publish)=28.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.542632536] [bspline_deskew_node]: [OK] Deskewing selesai: 508 titik, proc=6.9ms (opt=1.9ms), e2e(akuisisi->publish)=9.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.634852018] [bspline_deskew_node]: [OK] Deskewing selesai: 520 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=7.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.745985104] [bspline_deskew_node]: [OK] Deskewing selesai: 506 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=5.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.838932940] [bspline_deskew_node]: [OK] Deskewing selesai: 487 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=10.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872104.952642922] [bspline_deskew_node]: [OK] Deskewing selesai: 516 titik, proc=9.0ms (opt=2.1ms), e2e(akuisisi->publish)=33.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.042180527] [bspline_deskew_node]: [OK] Deskewing selesai: 501 titik, proc=6.6ms (opt=1.8ms), e2e(akuisisi->publish)=6.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.139671578] [bspline_deskew_node]: [OK] Deskewing selesai: 510 titik, proc=6.3ms (opt=1.8ms), e2e(akuisisi->publish)=4.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.246557672] [bspline_deskew_node]: [OK] Deskewing selesai: 511 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=10.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.339494396] [bspline_deskew_node]: [OK] Deskewing selesai: 511 titik, proc=8.2ms (opt=3.5ms), e2e(akuisisi->publish)=8.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.452249636] [bspline_deskew_node]: [OK] Deskewing selesai: 502 titik, proc=8.8ms (opt=2.1ms), e2e(akuisisi->publish)=31.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.542483112] [bspline_deskew_node]: [OK] Deskewing selesai: 523 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=3.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.634718427] [bspline_deskew_node]: [OK] Deskewing selesai: 514 titik, proc=7.4ms (opt=1.9ms), e2e(akuisisi->publish)=9.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.745836477] [bspline_deskew_node]: [OK] Deskewing selesai: 523 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=7.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.838074274] [bspline_deskew_node]: [OK] Deskewing selesai: 527 titik, proc=6.5ms (opt=1.8ms), e2e(akuisisi->publish)=5.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872105.950816957] [bspline_deskew_node]: [OK] Deskewing selesai: 533 titik, proc=9.1ms (opt=2.1ms), e2e(akuisisi->publish)=28.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.041836084] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=8.2ms (opt=1.9ms), e2e(akuisisi->publish)=1.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.050671607] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=13.0 med=12.7 p95=15.0 p99=16.0 max=16.3
+opt_ms: mean=2.3 med=2.0 p95=3.9 p99=4.9 max=5.3
+queue_ms: mean=24.7 med=25.0 p95=25.0 p99=30.3 max=50.0
+transport_ms: mean=-15.7 med=-19.0 p95=-0.8 p99=0.3 max=0.3
+e2e_ms: mean=13.1 med=7.7 p95=32.7 p99=45.8 max=48.0
+e2e_start_ms: mean=112.6 med=106.9 p95=132.9 p99=143.9 max=146.8
+e2e_raw_ms: mean=9.0 med=5.9 p95=23.9 p99=29.2 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.7 med=-10.6 p95=0.4 p99=1.4 max=1.5
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=10 stepper=25
+cpu_pct=33 rss_mb=77 period_ms=102.0
+counters scans_rx=80 scans_done=80 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=80 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872106.134826697] [bspline_deskew_node]: [OK] Deskewing selesai: 529 titik, proc=6.7ms (opt=1.8ms), e2e(akuisisi->publish)=7.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.244675392] [bspline_deskew_node]: [OK] Deskewing selesai: 525 titik, proc=7.3ms (opt=1.8ms), e2e(akuisisi->publish)=4.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.337786691] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=7.0ms (opt=1.9ms), e2e(akuisisi->publish)=3.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.450020410] [bspline_deskew_node]: [OK] Deskewing selesai: 531 titik, proc=8.8ms (opt=2.1ms), e2e(akuisisi->publish)=8.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.540299127] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=6.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.635695099] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=7.0ms (opt=2.0ms), e2e(akuisisi->publish)=4.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.744009586] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=2.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.837989257] [bspline_deskew_node]: [OK] Deskewing selesai: 514 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=8.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872106.947341451] [bspline_deskew_node]: [OK] Deskewing selesai: 516 titik, proc=6.6ms (opt=2.0ms), e2e(akuisisi->publish)=5.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.040337471] [bspline_deskew_node]: [OK] Deskewing selesai: 520 titik, proc=7.5ms (opt=1.8ms), e2e(akuisisi->publish)=3.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.153233063] [bspline_deskew_node]: [OK] Deskewing selesai: 504 titik, proc=9.3ms (opt=3.3ms), e2e(akuisisi->publish)=34.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.244542005] [bspline_deskew_node]: [OK] Deskewing selesai: 512 titik, proc=8.1ms (opt=2.1ms), e2e(akuisisi->publish)=7.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.336352727] [bspline_deskew_node]: [OK] Deskewing selesai: 509 titik, proc=7.3ms (opt=1.9ms), e2e(akuisisi->publish)=5.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.449125577] [bspline_deskew_node]: [OK] Deskewing selesai: 515 titik, proc=7.9ms (opt=3.0ms), e2e(akuisisi->publish)=11.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.540911520] [bspline_deskew_node]: [OK] Deskewing selesai: 507 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=9.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.633384892] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=7.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.743665810] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=7.4ms (opt=1.9ms), e2e(akuisisi->publish)=12.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.836339015] [bspline_deskew_node]: [OK] Deskewing selesai: 515 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=10.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872107.947198027] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=7.6ms (opt=3.0ms), e2e(akuisisi->publish)=8.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872108.039587657] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=7.2ms (opt=1.8ms), e2e(akuisisi->publish)=6.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872108.046717639] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=13.0 med=12.7 p95=14.9 p99=16.0 max=16.3
+opt_ms: mean=2.2 med=2.0 p95=3.8 p99=4.8 max=5.3
+queue_ms: mean=24.7 med=25.0 p95=25.0 p99=25.3 max=50.0
+transport_ms: mean=-16.1 med=-18.5 p95=-1.1 p99=0.3 max=0.3
+e2e_ms: mean=12.2 med=7.4 p95=32.7 p99=45.3 max=48.0
+e2e_start_ms: mean=111.6 med=106.9 p95=132.6 p99=143.1 max=146.8
+e2e_raw_ms: mean=8.7 med=6.2 p95=23.8 p99=25.1 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.8 med=-10.8 p95=0.3 p99=1.3 max=1.4
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=110 imu=10 stepper=25
+cpu_pct=33 rss_mb=77 period_ms=102.0
+counters scans_rx=100 scans_done=100 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=100 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872108.152482156] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=8.2ms (opt=2.0ms), e2e(akuisisi->publish)=29.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872108.243099559] [bspline_deskew_node]: [OK] Deskewing selesai: 508 titik, proc=7.2ms (opt=2.1ms), e2e(akuisisi->publish)=10.2ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872108.245035509] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872108.335168430] [bspline_deskew_node]: [OK] Deskewing selesai: 522 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=8.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872108.448723597] [bspline_deskew_node]: [OK] Deskewing selesai: 517 titik, proc=9.1ms (opt=3.8ms), e2e(akuisisi->publish)=6.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872108.539624649] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=6.5ms (opt=1.8ms), e2e(akuisisi->publish)=3.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872108.650591810] [bspline_deskew_node]: [OK] Deskewing selesai: 510 titik, proc=8.3ms (opt=1.9ms), e2e(akuisisi->publish)=34.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872108.752027704] [bspline_deskew_node]: [OK] Deskewing selesai: 519 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=32.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872108.839715322] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=6.3ms (opt=1.8ms), e2e(akuisisi->publish)=5.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872108.946052693] [bspline_deskew_node]: [OK] Deskewing selesai: 527 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=3.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.038213804] [bspline_deskew_node]: [OK] Deskewing selesai: 512 titik, proc=7.9ms (opt=3.0ms), e2e(akuisisi->publish)=9.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.150076708] [bspline_deskew_node]: [OK] Deskewing selesai: 516 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=6.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.240966760] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=7.4ms (opt=1.8ms), e2e(akuisisi->publish)=5.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.334475541] [bspline_deskew_node]: [OK] Deskewing selesai: 532 titik, proc=6.1ms (opt=1.7ms), e2e(akuisisi->publish)=2.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.444517848] [bspline_deskew_node]: [OK] Deskewing selesai: 529 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=8.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.537321868] [bspline_deskew_node]: [OK] Deskewing selesai: 523 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=6.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.649447976] [bspline_deskew_node]: [OK] Deskewing selesai: 525 titik, proc=8.4ms (opt=2.0ms), e2e(akuisisi->publish)=4.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.740911400] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=10.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.835113183] [bspline_deskew_node]: [OK] Deskewing selesai: 529 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=8.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872109.944458321] [bspline_deskew_node]: [OK] Deskewing selesai: 530 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=13.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.038050454] [bspline_deskew_node]: [OK] Deskewing selesai: 522 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=11.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.043819025] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=13.0 med=12.7 p95=14.9 p99=15.9 max=16.3
+opt_ms: mean=2.2 med=2.0 p95=3.8 p99=4.7 max=5.3
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.0 max=50.0
+transport_ms: mean=-16.4 med=-18.4 p95=-1.2 p99=0.2 max=0.3
+e2e_ms: mean=12.0 med=7.6 p95=32.7 p99=44.6 max=48.0
+e2e_start_ms: mean=111.4 med=107.0 p95=132.6 p99=142.8 max=146.8
+e2e_raw_ms: mean=8.4 med=6.5 p95=23.5 p99=24.7 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.6 med=-10.8 p95=1.1 p99=1.6 max=1.7
+rate_hz lidar=10.02 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=77 period_ms=102.0
+counters scans_rx=120 scans_done=120 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=120 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872110.149066448] [bspline_deskew_node]: [OK] Deskewing selesai: 519 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=9.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.240937596] [bspline_deskew_node]: [OK] Deskewing selesai: 527 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=7.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.333324096] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=7.7ms (opt=3.0ms), e2e(akuisisi->publish)=13.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.444539183] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=11.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.547735064] [bspline_deskew_node]: [OK] Deskewing selesai: 542 titik, proc=7.0ms (opt=1.9ms), e2e(akuisisi->publish)=9.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.648619013] [bspline_deskew_node]: [OK] Deskewing selesai: 540 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=7.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.740509161] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=12.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.836207781] [bspline_deskew_node]: [OK] Deskewing selesai: 537 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=10.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872110.944048063] [bspline_deskew_node]: [OK] Deskewing selesai: 530 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=8.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.036968213] [bspline_deskew_node]: [OK] Deskewing selesai: 545 titik, proc=8.3ms (opt=3.2ms), e2e(akuisisi->publish)=6.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.149471230] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=8.5ms (opt=3.2ms), e2e(akuisisi->publish)=12.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.239965948] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=10.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.332586430] [bspline_deskew_node]: [OK] Deskewing selesai: 540 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=7.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.443293590] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=6.2ms (opt=1.8ms), e2e(akuisisi->publish)=5.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.536672130] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=8.2ms (opt=2.1ms), e2e(akuisisi->publish)=11.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.648452163] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=7.9ms (opt=3.2ms), e2e(akuisisi->publish)=9.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.739811513] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=7.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.853364069] [bspline_deskew_node]: [OK] Deskewing selesai: 533 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=30.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872111.943814232] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=11.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.036474326] [bspline_deskew_node]: [OK] Deskewing selesai: 530 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=8.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.045012570] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.9 p99=15.8 max=16.3
+opt_ms: mean=2.2 med=1.9 p95=3.6 p99=4.5 max=5.3
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.0 max=50.0
+transport_ms: mean=-16.3 med=-17.7 p95=-1.5 p99=0.1 max=0.3
+e2e_ms: mean=11.8 med=8.0 p95=32.5 p99=43.9 max=48.0
+e2e_start_ms: mean=111.2 med=107.4 p95=132.1 p99=142.5 max=146.8
+e2e_raw_ms: mean=8.6 med=7.2 p95=23.4 p99=24.6 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.3 med=-10.1 p95=1.0 p99=1.7 max=1.7
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=77 period_ms=102.0
+counters scans_rx=140 scans_done=140 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=140 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872112.148484563] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=7.9ms (opt=3.4ms), e2e(akuisisi->publish)=6.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.240350210] [bspline_deskew_node]: [OK] Deskewing selesai: 545 titik, proc=8.1ms (opt=1.9ms), e2e(akuisisi->publish)=12.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.353298654] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=8.4ms (opt=2.0ms), e2e(akuisisi->publish)=35.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.443487815] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=8.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.535366241] [bspline_deskew_node]: [OK] Deskewing selesai: 554 titik, proc=6.7ms (opt=1.9ms), e2e(akuisisi->publish)=6.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.649039686] [bspline_deskew_node]: [OK] Deskewing selesai: 547 titik, proc=7.4ms (opt=2.1ms), e2e(akuisisi->publish)=12.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.739707275] [bspline_deskew_node]: [OK] Deskewing selesai: 547 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=10.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.851472474] [bspline_deskew_node]: [OK] Deskewing selesai: 551 titik, proc=8.5ms (opt=1.9ms), e2e(akuisisi->publish)=33.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872112.943164232] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=7.4ms (opt=2.8ms), e2e(akuisisi->publish)=5.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872113.035826234] [bspline_deskew_node]: [OK] Deskewing selesai: 519 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=11.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872113.147183747] [bspline_deskew_node]: [OK] Deskewing selesai: 548 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=9.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872113.240250268] [bspline_deskew_node]: [OK] Deskewing selesai: 540 titik, proc=8.4ms (opt=2.0ms), e2e(akuisisi->publish)=7.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872113.352194968] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=9.0ms (opt=2.1ms), e2e(akuisisi->publish)=38.1ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872113.354294714] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872113.443805041] [bspline_deskew_node]: [OK] Deskewing selesai: 524 titik, proc=7.7ms (opt=3.0ms), e2e(akuisisi->publish)=11.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872113.535608985] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=8.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872113.647496833] [bspline_deskew_node]: [OK] Deskewing selesai: 531 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=6.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872113.740416761] [bspline_deskew_node]: [OK] Deskewing selesai: 532 titik, proc=7.7ms (opt=2.0ms), e2e(akuisisi->publish)=12.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872113.835384750] [bspline_deskew_node]: [OK] Deskewing selesai: 523 titik, proc=6.7ms (opt=2.0ms), e2e(akuisisi->publish)=10.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872113.943937033] [bspline_deskew_node]: [OK] Deskewing selesai: 520 titik, proc=7.3ms (opt=1.8ms), e2e(akuisisi->publish)=8.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.036421201] [bspline_deskew_node]: [OK] Deskewing selesai: 538 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=6.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.043212626] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.9 p99=15.7 max=16.3
+opt_ms: mean=2.2 med=1.9 p95=3.5 p99=4.4 max=5.3
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.0 max=50.0
+transport_ms: mean=-16.2 med=-17.4 p95=-1.6 p99=0.0 max=0.3
+e2e_ms: mean=11.9 med=8.3 p95=33.1 p99=43.1 max=48.0
+e2e_start_ms: mean=111.4 med=107.9 p95=132.6 p99=142.2 max=146.8
+e2e_raw_ms: mean=8.7 med=7.5 p95=23.0 p99=24.5 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.1 med=-10.1 p95=1.0 p99=1.7 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=77 period_ms=102.0
+counters scans_rx=160 scans_done=160 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=160 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872114.149452422] [bspline_deskew_node]: [OK] Deskewing selesai: 542 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=11.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.240698272] [bspline_deskew_node]: [OK] Deskewing selesai: 538 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=9.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.333805423] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=7.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.444342656] [bspline_deskew_node]: [OK] Deskewing selesai: 538 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=13.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.537020287] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=8.0ms (opt=1.9ms), e2e(akuisisi->publish)=11.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.648506504] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=7.9ms (opt=3.1ms), e2e(akuisisi->publish)=9.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.739400057] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=7.4ms (opt=1.8ms), e2e(akuisisi->publish)=7.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.861965525] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=6.9ms (opt=1.9ms), e2e(akuisisi->publish)=38.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872114.943547572] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=11.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.035994480] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=8.1ms (opt=1.9ms), e2e(akuisisi->publish)=8.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.146748195] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=7.9ms (opt=2.7ms), e2e(akuisisi->publish)=14.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.239188493] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=8.1ms (opt=3.1ms), e2e(akuisisi->publish)=12.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.352141880] [bspline_deskew_node]: [OK] Deskewing selesai: 532 titik, proc=9.5ms (opt=2.1ms), e2e(akuisisi->publish)=35.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.442149579] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=6.7ms (opt=2.0ms), e2e(akuisisi->publish)=8.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.534668820] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=8.5ms (opt=2.0ms), e2e(akuisisi->publish)=14.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.645978963] [bspline_deskew_node]: [OK] Deskewing selesai: 545 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=11.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.737616332] [bspline_deskew_node]: [OK] Deskewing selesai: 529 titik, proc=7.5ms (opt=2.9ms), e2e(akuisisi->publish)=10.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.849973830] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=15.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872115.941609625] [bspline_deskew_node]: [OK] Deskewing selesai: 554 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=13.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.034169885] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=7.8ms (opt=3.0ms), e2e(akuisisi->publish)=11.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.042341203] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.9 p99=15.6 max=16.3
+opt_ms: mean=2.2 med=1.9 p95=3.5 p99=4.2 max=5.3
+queue_ms: mean=25.0 med=25.0 p95=25.0 p99=30.3 max=50.0
+transport_ms: mean=-15.9 med=-17.0 p95=-2.0 p99=-0.0 max=0.3
+e2e_ms: mean=12.2 med=8.8 p95=33.9 p99=42.4 max=48.0
+e2e_start_ms: mean=111.6 med=108.4 p95=132.6 p99=142.0 max=146.8
+e2e_raw_ms: mean=9.1 med=8.0 p95=23.0 p99=27.7 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.1 med=-10.1 p95=0.9 p99=1.7 max=1.7
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=77 period_ms=102.0
+counters scans_rx=180 scans_done=180 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=180 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872116.145036249] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=7.9ms (opt=2.1ms), e2e(akuisisi->publish)=9.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.237535139] [bspline_deskew_node]: [OK] Deskewing selesai: 546 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=15.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.350084378] [bspline_deskew_node]: [OK] Deskewing selesai: 543 titik, proc=8.7ms (opt=2.1ms), e2e(akuisisi->publish)=13.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.441866284] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=8.4ms (opt=2.1ms), e2e(akuisisi->publish)=10.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.535136509] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=8.7ms (opt=2.6ms), e2e(akuisisi->publish)=16.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.645049204] [bspline_deskew_node]: [OK] Deskewing selesai: 524 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=14.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.735953590] [bspline_deskew_node]: [OK] Deskewing selesai: 543 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=12.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.847736197] [bspline_deskew_node]: [OK] Deskewing selesai: 542 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=18.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872116.940145642] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=7.4ms (opt=1.8ms), e2e(akuisisi->publish)=16.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.033480756] [bspline_deskew_node]: [OK] Deskewing selesai: 550 titik, proc=7.7ms (opt=3.0ms), e2e(akuisisi->publish)=14.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.144277231] [bspline_deskew_node]: [OK] Deskewing selesai: 538 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=12.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.237149418] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=17.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.348174820] [bspline_deskew_node]: [OK] Deskewing selesai: 519 titik, proc=7.5ms (opt=2.1ms), e2e(akuisisi->publish)=15.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.438503907] [bspline_deskew_node]: [OK] Deskewing selesai: 538 titik, proc=6.4ms (opt=1.7ms), e2e(akuisisi->publish)=13.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.552216316] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=8.5ms (opt=1.9ms), e2e(akuisisi->publish)=44.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.643821463] [bspline_deskew_node]: [OK] Deskewing selesai: 533 titik, proc=7.3ms (opt=2.0ms), e2e(akuisisi->publish)=17.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.735464721] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=15.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.846298455] [bspline_deskew_node]: [OK] Deskewing selesai: 522 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=20.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872117.939132623] [bspline_deskew_node]: [OK] Deskewing selesai: 515 titik, proc=7.9ms (opt=3.2ms), e2e(akuisisi->publish)=18.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872118.051807566] [bspline_deskew_node]: [OK] Deskewing selesai: 518 titik, proc=9.1ms (opt=2.1ms), e2e(akuisisi->publish)=41.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872118.059966143] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=13.0 med=12.7 p95=14.8 p99=15.5 max=16.3
+opt_ms: mean=2.2 med=2.0 p95=3.4 p99=4.1 max=5.3
+queue_ms: mean=25.0 med=25.0 p95=25.0 p99=25.3 max=50.0
+transport_ms: mean=-15.3 med=-16.3 p95=-2.7 p99=-0.1 max=0.3
+e2e_ms: mean=12.7 med=9.5 p95=34.5 p99=44.1 max=48.0
+e2e_start_ms: mean=112.1 med=109.1 p95=132.9 p99=143.1 max=146.8
+e2e_raw_ms: mean=9.7 med=8.6 p95=22.3 p99=25.0 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.2 med=-10.2 p95=0.8 p99=1.7 max=1.7
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=200 scans_done=200 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=200 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons -
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=1.000 reasons=-
+[INFO] [1796872118.141851005] [bspline_deskew_node]: [OK] Deskewing selesai: 530 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=22.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872118.235083489] [bspline_deskew_node]: [OK] Deskewing selesai: 529 titik, proc=8.5ms (opt=2.0ms), e2e(akuisisi->publish)=20.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872118.346378725] [bspline_deskew_node]: [OK] Deskewing selesai: 523 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=18.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872118.438292076] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=7.7ms (opt=3.0ms), e2e(akuisisi->publish)=16.3ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872118.440514545] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872118.550309295] [bspline_deskew_node]: [OK] Deskewing selesai: 531 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=21.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872118.640579475] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=6.6ms (opt=2.0ms), e2e(akuisisi->publish)=19.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872118.734298146] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=17.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872118.845223714] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=8.0ms (opt=1.9ms), e2e(akuisisi->publish)=23.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872118.937950993] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=8.1ms (opt=3.2ms), e2e(akuisisi->publish)=21.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.050147305] [bspline_deskew_node]: [OK] Deskewing selesai: 533 titik, proc=9.3ms (opt=2.0ms), e2e(akuisisi->publish)=44.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.140447115] [bspline_deskew_node]: [OK] Deskewing selesai: 522 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=17.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.233616470] [bspline_deskew_node]: [OK] Deskewing selesai: 530 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=23.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.344651852] [bspline_deskew_node]: [OK] Deskewing selesai: 529 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=20.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.437755336] [bspline_deskew_node]: [OK] Deskewing selesai: 516 titik, proc=6.7ms (opt=1.9ms), e2e(akuisisi->publish)=18.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.548266440] [bspline_deskew_node]: [OK] Deskewing selesai: 519 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=16.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.639915513] [bspline_deskew_node]: [OK] Deskewing selesai: 518 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=14.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.752632104] [bspline_deskew_node]: [OK] Deskewing selesai: 523 titik, proc=9.0ms (opt=2.1ms), e2e(akuisisi->publish)=45.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.843587971] [bspline_deskew_node]: [OK] Deskewing selesai: 515 titik, proc=7.7ms (opt=3.1ms), e2e(akuisisi->publish)=18.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.935370656] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=15.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872119.942759119] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.8 p99=15.5 max=16.3
+opt_ms: mean=2.2 med=2.0 p95=3.3 p99=4.1 max=5.3
+queue_ms: mean=25.0 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.4 med=-15.6 p95=-2.0 p99=-0.2 max=0.3
+e2e_ms: mean=13.5 med=10.2 p95=34.8 p99=45.1 max=48.0
+e2e_start_ms: mean=112.9 med=109.7 p95=134.1 p99=143.2 max=146.8
+e2e_raw_ms: mean=10.5 med=9.1 p95=23.0 p99=24.7 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.3 med=-10.3 p95=0.7 p99=1.6 max=1.7
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=34 rss_mb=78 period_ms=102.0
+counters scans_rx=220 scans_done=220 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=219 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.995 reasons=-
+[INFO] [1796872120.046734095] [bspline_deskew_node]: [OK] Deskewing selesai: 500 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=14.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872120.138940280] [bspline_deskew_node]: [OK] Deskewing selesai: 493 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=19.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872120.251029999] [bspline_deskew_node]: [OK] Deskewing selesai: 503 titik, proc=8.8ms (opt=2.0ms), e2e(akuisisi->publish)=42.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872120.342592424] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=8.0ms (opt=3.0ms), e2e(akuisisi->publish)=15.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872120.435262258] [bspline_deskew_node]: [OK] Deskewing selesai: 515 titik, proc=7.9ms (opt=2.0ms), e2e(akuisisi->publish)=21.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872120.545676714] [bspline_deskew_node]: [OK] Deskewing selesai: 486 titik, proc=7.6ms (opt=2.1ms), e2e(akuisisi->publish)=19.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872120.638795790] [bspline_deskew_node]: [OK] Deskewing selesai: 506 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=17.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872120.750142341] [bspline_deskew_node]: [OK] Deskewing selesai: 518 titik, proc=7.5ms (opt=1.8ms), e2e(akuisisi->publish)=23.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872120.841811099] [bspline_deskew_node]: [OK] Deskewing selesai: 500 titik, proc=7.9ms (opt=3.1ms), e2e(akuisisi->publish)=21.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872120.934811657] [bspline_deskew_node]: [OK] Deskewing selesai: 511 titik, proc=8.3ms (opt=2.0ms), e2e(akuisisi->publish)=18.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.045563409] [bspline_deskew_node]: [OK] Deskewing selesai: 512 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=24.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.138168336] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=7.9ms (opt=3.2ms), e2e(akuisisi->publish)=22.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.250247925] [bspline_deskew_node]: [OK] Deskewing selesai: 498 titik, proc=8.0ms (opt=3.2ms), e2e(akuisisi->publish)=20.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.323700710] [bspline_deskew_node]: [OK] Deskewing selesai: 495 titik, proc=6.6ms (opt=2.0ms), e2e(akuisisi->publish)=0.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.434623278] [bspline_deskew_node]: [OK] Deskewing selesai: 503 titik, proc=8.3ms (opt=2.1ms), e2e(akuisisi->publish)=23.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.545117918] [bspline_deskew_node]: [OK] Deskewing selesai: 516 titik, proc=7.5ms (opt=1.8ms), e2e(akuisisi->publish)=21.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.638404940] [bspline_deskew_node]: [OK] Deskewing selesai: 510 titik, proc=8.0ms (opt=3.3ms), e2e(akuisisi->publish)=19.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.750080380] [bspline_deskew_node]: [OK] Deskewing selesai: 504 titik, proc=7.7ms (opt=3.0ms), e2e(akuisisi->publish)=17.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.842064602] [bspline_deskew_node]: [OK] Deskewing selesai: 501 titik, proc=6.6ms (opt=2.0ms), e2e(akuisisi->publish)=23.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.934510214] [bspline_deskew_node]: [OK] Deskewing selesai: 507 titik, proc=7.9ms (opt=2.0ms), e2e(akuisisi->publish)=21.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872121.941569047] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.8 p99=15.5 max=16.3
+opt_ms: mean=2.2 med=2.0 p95=3.3 p99=4.1 max=5.3
+queue_ms: mean=25.0 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-13.7 med=-15.2 p95=-1.6 p99=-0.4 max=0.3
+e2e_ms: mean=14.1 med=11.1 p95=34.8 p99=44.9 max=48.0
+e2e_start_ms: mean=113.5 med=110.6 p95=134.1 p99=143.8 max=146.8
+e2e_raw_ms: mean=11.3 med=9.7 p95=23.3 p99=24.6 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.4 med=-10.5 p95=0.6 p99=1.6 max=1.7
+rate_hz lidar=10.12 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=240 scans_done=240 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=239 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+[INFO] [1796872122.046103006] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=8.5ms (opt=2.0ms), e2e(akuisisi->publish)=19.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872122.138676007] [bspline_deskew_node]: [OK] Deskewing selesai: 508 titik, proc=8.0ms (opt=3.2ms), e2e(akuisisi->publish)=17.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872122.249982205] [bspline_deskew_node]: [OK] Deskewing selesai: 495 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=22.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872122.340556571] [bspline_deskew_node]: [OK] Deskewing selesai: 492 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=20.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872122.433730167] [bspline_deskew_node]: [OK] Deskewing selesai: 506 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=18.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872122.544317511] [bspline_deskew_node]: [OK] Deskewing selesai: 519 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=16.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872122.637820108] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=22.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872122.749704641] [bspline_deskew_node]: [OK] Deskewing selesai: 501 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=20.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872122.841208917] [bspline_deskew_node]: [OK] Deskewing selesai: 522 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=18.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872122.934207179] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=7.9ms (opt=2.0ms), e2e(akuisisi->publish)=23.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872123.049440387] [bspline_deskew_node]: [OK] Deskewing selesai: 500 titik, proc=10.6ms (opt=4.1ms), e2e(akuisisi->publish)=21.7ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872123.139182122] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=9.9ms (opt=3.9ms), e2e(akuisisi->publish)=19.8ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872123.217403067] [bspline_deskew_node]: [OK] Deskewing selesai: 502 titik, proc=8.2ms (opt=3.7ms), e2e(akuisisi->publish)=0.4ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872123.342278097] [bspline_deskew_node]: [OK] Deskewing selesai: 492 titik, proc=9.7ms (opt=4.9ms), e2e(akuisisi->publish)=23.3ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872123.435254599] [bspline_deskew_node]: [OK] Deskewing selesai: 477 titik, proc=9.5ms (opt=4.9ms), e2e(akuisisi->publish)=21.1ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872123.529885772] [bspline_deskew_node]: [OK] Deskewing selesai: 478 titik, proc=12.6ms (opt=5.1ms), e2e(akuisisi->publish)=27.0ms, opt=lm iter=2 cost_opt=0.0000
+[WARN] [1796872123.531900167] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872123.638799187] [bspline_deskew_node]: [OK] Deskewing selesai: 468 titik, proc=9.6ms (opt=4.0ms), e2e(akuisisi->publish)=24.8ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872123.750139052] [bspline_deskew_node]: [OK] Deskewing selesai: 475 titik, proc=11.1ms (opt=4.1ms), e2e(akuisisi->publish)=47.7ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872123.841493346] [bspline_deskew_node]: [OK] Deskewing selesai: 472 titik, proc=9.9ms (opt=3.9ms), e2e(akuisisi->publish)=20.8ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872123.915237317] [bspline_deskew_node]: [OK] Deskewing selesai: 475 titik, proc=6.8ms (opt=2.3ms), e2e(akuisisi->publish)=1.3ms, opt=lm iter=1 cost_opt=0.0000
+[INFO] [1796872123.924165229] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=13.0 med=12.8 p95=14.9 p99=16.1 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.8 p99=4.9 max=5.3
+queue_ms: mean=25.0 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-13.2 med=-14.7 p95=-1.6 p99=-0.2 max=0.3
+e2e_ms: mean=14.6 med=11.9 p95=34.8 p99=45.3 max=48.0
+e2e_start_ms: mean=113.9 med=111.2 p95=134.1 p99=144.9 max=149.3
+e2e_raw_ms: mean=11.8 med=10.1 p95=23.4 p99=24.8 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.5 med=-10.6 p95=0.5 p99=1.5 max=1.6
+rate_hz lidar=10.12 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=34 rss_mb=78 period_ms=102.0
+counters scans_rx=260 scans_done=260 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=259 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+[INFO] [1796872124.045074156] [bspline_deskew_node]: [OK] Deskewing selesai: 462 titik, proc=9.6ms (opt=5.0ms), e2e(akuisisi->publish)=24.4ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872124.132277976] [bspline_deskew_node]: [OK] Deskewing selesai: 450 titik, proc=4.8ms (opt=1.4ms), e2e(akuisisi->publish)=22.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872124.245987570] [bspline_deskew_node]: [OK] Deskewing selesai: 469 titik, proc=7.5ms (opt=2.0ms), e2e(akuisisi->publish)=20.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872124.338078070] [bspline_deskew_node]: [OK] Deskewing selesai: 454 titik, proc=7.4ms (opt=3.1ms), e2e(akuisisi->publish)=18.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872124.449820436] [bspline_deskew_node]: [OK] Deskewing selesai: 456 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=23.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872124.540542210] [bspline_deskew_node]: [OK] Deskewing selesai: 476 titik, proc=6.7ms (opt=2.0ms), e2e(akuisisi->publish)=21.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872124.634243251] [bspline_deskew_node]: [OK] Deskewing selesai: 474 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=19.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872124.710189376] [bspline_deskew_node]: [OK] Deskewing selesai: 477 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=0.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872124.838023951] [bspline_deskew_node]: [OK] Deskewing selesai: 469 titik, proc=7.6ms (opt=3.1ms), e2e(akuisisi->publish)=23.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872124.950365818] [bspline_deskew_node]: [OK] Deskewing selesai: 489 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=21.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.022425044] [bspline_deskew_node]: [OK] Deskewing selesai: 462 titik, proc=6.5ms (opt=1.8ms), e2e(akuisisi->publish)=1.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.133652983] [bspline_deskew_node]: [OK] Deskewing selesai: 474 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=24.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.244190716] [bspline_deskew_node]: [OK] Deskewing selesai: 465 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=22.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.317404889] [bspline_deskew_node]: [OK] Deskewing selesai: 459 titik, proc=7.0ms (opt=2.8ms), e2e(akuisisi->publish)=3.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.410659633] [bspline_deskew_node]: [OK] Deskewing selesai: 466 titik, proc=7.0ms (opt=2.0ms), e2e(akuisisi->publish)=1.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.539954748] [bspline_deskew_node]: [OK] Deskewing selesai: 470 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=24.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.652249079] [bspline_deskew_node]: [OK] Deskewing selesai: 463 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=47.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.726330106] [bspline_deskew_node]: [OK] Deskewing selesai: 463 titik, proc=9.2ms (opt=2.0ms), e2e(akuisisi->publish)=27.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.819833146] [bspline_deskew_node]: [OK] Deskewing selesai: 448 titik, proc=6.2ms (opt=1.9ms), e2e(akuisisi->publish)=1.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.947080831] [bspline_deskew_node]: [OK] Deskewing selesai: 489 titik, proc=6.6ms (opt=2.0ms), e2e(akuisisi->publish)=23.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872125.956202262] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.9 p99=16.0 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.8 p99=4.9 max=5.3
+queue_ms: mean=24.9 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-12.8 med=-14.1 p95=-1.2 p99=-0.0 max=0.3
+e2e_ms: mean=14.9 med=12.4 p95=34.8 p99=45.9 max=48.0
+e2e_start_ms: mean=114.3 med=111.7 p95=134.1 p99=146.0 max=149.3
+e2e_raw_ms: mean=12.1 med=10.5 p95=23.8 p99=24.8 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.7 med=-10.7 p95=0.4 p99=1.4 max=1.4
+rate_hz lidar=10.12 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.1
+counters scans_rx=280 scans_done=280 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=279 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+[INFO] [1796872126.040124593] [bspline_deskew_node]: [OK] Deskewing selesai: 464 titik, proc=8.5ms (opt=2.3ms), e2e(akuisisi->publish)=21.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872126.112955579] [bspline_deskew_node]: [OK] Deskewing selesai: 477 titik, proc=7.5ms (opt=3.0ms), e2e(akuisisi->publish)=2.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872126.225365225] [bspline_deskew_node]: [OK] Deskewing selesai: 462 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=0.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872126.334324528] [bspline_deskew_node]: [OK] Deskewing selesai: 462 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=23.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872126.445389318] [bspline_deskew_node]: [OK] Deskewing selesai: 456 titik, proc=6.4ms (opt=2.0ms), e2e(akuisisi->publish)=21.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872126.537932486] [bspline_deskew_node]: [OK] Deskewing selesai: 468 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=19.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872126.650356336] [bspline_deskew_node]: [OK] Deskewing selesai: 461 titik, proc=9.0ms (opt=2.0ms), e2e(akuisisi->publish)=49.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872126.741548222] [bspline_deskew_node]: [OK] Deskewing selesai: 451 titik, proc=7.3ms (opt=2.7ms), e2e(akuisisi->publish)=22.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872126.834111297] [bspline_deskew_node]: [OK] Deskewing selesai: 447 titik, proc=7.4ms (opt=1.9ms), e2e(akuisisi->publish)=20.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872126.914555100] [bspline_deskew_node]: [OK] Deskewing selesai: 453 titik, proc=6.0ms (opt=1.8ms), e2e(akuisisi->publish)=1.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872127.038822184] [bspline_deskew_node]: [OK] Deskewing selesai: 446 titik, proc=7.5ms (opt=2.7ms), e2e(akuisisi->publish)=24.3ms, opt=lm iter=1 cost_opt=0.0000
+[INFO] [1796872127.150994829] [bspline_deskew_node]: [OK] Deskewing selesai: 421 titik, proc=10.4ms (opt=4.1ms), e2e(akuisisi->publish)=47.4ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872127.224680244] [bspline_deskew_node]: [OK] Deskewing selesai: 436 titik, proc=9.2ms (opt=4.9ms), e2e(akuisisi->publish)=2.9ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872127.317448375] [bspline_deskew_node]: [OK] Deskewing selesai: 446 titik, proc=7.9ms (opt=3.6ms), e2e(akuisisi->publish)=0.8ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872127.445576729] [bspline_deskew_node]: [OK] Deskewing selesai: 438 titik, proc=9.9ms (opt=4.1ms), e2e(akuisisi->publish)=23.8ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872127.517411954] [bspline_deskew_node]: [OK] Deskewing selesai: 438 titik, proc=7.5ms (opt=3.3ms), e2e(akuisisi->publish)=4.6ms, opt=lm iter=1 cost_opt=0.0000
+[INFO] [1796872127.617970290] [bspline_deskew_node]: [OK] Deskewing selesai: 431 titik, proc=9.5ms (opt=5.0ms), e2e(akuisisi->publish)=2.5ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872127.721966136] [bspline_deskew_node]: [OK] Deskewing selesai: 446 titik, proc=6.8ms (opt=2.4ms), e2e(akuisisi->publish)=0.2ms, opt=lm iter=1 cost_opt=0.0000
+[INFO] [1796872127.815422177] [bspline_deskew_node]: [OK] Deskewing selesai: 463 titik, proc=9.6ms (opt=3.8ms), e2e(akuisisi->publish)=6.3ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872127.928442695] [bspline_deskew_node]: [OK] Deskewing selesai: 434 titik, proc=11.1ms (opt=5.4ms), e2e(akuisisi->publish)=29.1ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872127.936643068] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=13.0 med=12.8 p95=15.0 p99=16.0 max=16.9
+opt_ms: mean=2.3 med=2.0 p95=4.0 p99=5.0 max=5.4
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-12.6 med=-14.1 p95=-1.1 p99=0.3 max=0.3
+e2e_ms: mean=15.0 med=12.5 p95=35.5 p99=47.4 max=49.9
+e2e_start_ms: mean=114.3 med=111.9 p95=134.7 p99=146.8 max=149.3
+e2e_raw_ms: mean=12.1 med=10.5 p95=23.8 p99=24.9 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.8 med=-10.8 p95=0.3 p99=1.3 max=1.3
+rate_hz lidar=10.12 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=11 stepper=25
+cpu_pct=34 rss_mb=78 period_ms=102.1
+counters scans_rx=300 scans_done=300 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=299 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.997 reasons=-
+[INFO] [1796872128.020020026] [bspline_deskew_node]: [OK] Deskewing selesai: 413 titik, proc=10.1ms (opt=5.4ms), e2e(akuisisi->publish)=1.9ms, opt=lm iter=2 cost_opt=0.0000
+[INFO] [1796872128.109426279] [bspline_deskew_node]: [OK] Deskewing selesai: 418 titik, proc=5.9ms (opt=1.8ms), e2e(akuisisi->publish)=0.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872128.240094435] [bspline_deskew_node]: [OK] Deskewing selesai: 429 titik, proc=8.4ms (opt=2.2ms), e2e(akuisisi->publish)=22.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872128.312774143] [bspline_deskew_node]: [OK] Deskewing selesai: 417 titik, proc=5.8ms (opt=1.8ms), e2e(akuisisi->publish)=3.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872128.425860606] [bspline_deskew_node]: [OK] Deskewing selesai: 442 titik, proc=8.7ms (opt=2.0ms), e2e(akuisisi->publish)=26.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872128.535802356] [bspline_deskew_node]: [OK] Deskewing selesai: 437 titik, proc=7.3ms (opt=1.9ms), e2e(akuisisi->publish)=24.3ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872128.538089603] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872128.646885869] [bspline_deskew_node]: [OK] Deskewing selesai: 444 titik, proc=7.3ms (opt=3.0ms), e2e(akuisisi->publish)=22.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872128.720577728] [bspline_deskew_node]: [OK] Deskewing selesai: 453 titik, proc=6.3ms (opt=1.8ms), e2e(akuisisi->publish)=3.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872128.819332153] [bspline_deskew_node]: [OK] Deskewing selesai: 453 titik, proc=6.3ms (opt=1.8ms), e2e(akuisisi->publish)=0.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872128.944127738] [bspline_deskew_node]: [OK] Deskewing selesai: 463 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=23.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.035989534] [bspline_deskew_node]: [OK] Deskewing selesai: 442 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=21.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.110350432] [bspline_deskew_node]: [OK] Deskewing selesai: 464 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=2.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.220584609] [bspline_deskew_node]: [OK] Deskewing selesai: 470 titik, proc=6.6ms (opt=2.0ms), e2e(akuisisi->publish)=0.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.352983121] [bspline_deskew_node]: [OK] Deskewing selesai: 484 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=48.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.425989164] [bspline_deskew_node]: [OK] Deskewing selesai: 464 titik, proc=9.1ms (opt=2.1ms), e2e(akuisisi->publish)=29.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.515840195] [bspline_deskew_node]: [OK] Deskewing selesai: 445 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=1.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.648551264] [bspline_deskew_node]: [OK] Deskewing selesai: 474 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=24.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.721364918] [bspline_deskew_node]: [OK] Deskewing selesai: 462 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=5.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.814811865] [bspline_deskew_node]: [OK] Deskewing selesai: 470 titik, proc=6.4ms (opt=1.8ms), e2e(akuisisi->publish)=3.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.925509025] [bspline_deskew_node]: [OK] Deskewing selesai: 485 titik, proc=8.3ms (opt=1.9ms), e2e(akuisisi->publish)=26.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872129.933444509] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=13.0 med=12.8 p95=15.0 p99=16.2 max=16.9
+opt_ms: mean=2.3 med=2.0 p95=4.0 p99=5.1 max=5.4
+queue_ms: mean=24.6 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-12.6 med=-14.1 p95=-0.8 p99=0.3 max=0.3
+e2e_ms: mean=14.9 med=12.5 p95=35.5 p99=47.6 max=49.9
+e2e_start_ms: mean=114.3 med=111.9 p95=134.7 p99=148.4 max=149.9
+e2e_raw_ms: mean=12.0 med=10.2 p95=23.9 p99=24.9 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.6 med=-10.7 p95=0.3 p99=1.6 max=1.7
+rate_hz lidar=10.01 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=32 rss_mb=78 period_ms=102.1
+counters scans_rx=320 scans_done=320 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=319 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.997 reasons=-
+[INFO] [1796872130.035092571] [bspline_deskew_node]: [OK] Deskewing selesai: 506 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=24.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872130.109154524] [bspline_deskew_node]: [OK] Deskewing selesai: 485 titik, proc=7.2ms (opt=1.8ms), e2e(akuisisi->publish)=5.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872130.219808813] [bspline_deskew_node]: [OK] Deskewing selesai: 477 titik, proc=7.2ms (opt=1.8ms), e2e(akuisisi->publish)=3.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872130.314678098] [bspline_deskew_node]: [OK] Deskewing selesai: 477 titik, proc=6.2ms (opt=1.9ms), e2e(akuisisi->publish)=1.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872130.425225461] [bspline_deskew_node]: [OK] Deskewing selesai: 489 titik, proc=8.2ms (opt=2.0ms), e2e(akuisisi->publish)=6.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872130.515074344] [bspline_deskew_node]: [OK] Deskewing selesai: 475 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=4.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872130.614861494] [bspline_deskew_node]: [OK] Deskewing selesai: 498 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=2.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872130.719682416] [bspline_deskew_node]: [OK] Deskewing selesai: 497 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=0.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872130.814931591] [bspline_deskew_node]: [OK] Deskewing selesai: 498 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=6.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872130.925283675] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=8.8ms (opt=3.8ms), e2e(akuisisi->publish)=4.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.015530152] [bspline_deskew_node]: [OK] Deskewing selesai: 509 titik, proc=6.6ms (opt=2.0ms), e2e(akuisisi->publish)=1.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.145850474] [bspline_deskew_node]: [OK] Deskewing selesai: 512 titik, proc=8.3ms (opt=2.1ms), e2e(akuisisi->publish)=24.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.237957344] [bspline_deskew_node]: [OK] Deskewing selesai: 502 titik, proc=7.7ms (opt=3.3ms), e2e(akuisisi->publish)=22.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.310191126] [bspline_deskew_node]: [OK] Deskewing selesai: 515 titik, proc=6.3ms (opt=1.8ms), e2e(akuisisi->publish)=3.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.423604700] [bspline_deskew_node]: [OK] Deskewing selesai: 515 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=1.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.533623154] [bspline_deskew_node]: [OK] Deskewing selesai: 504 titik, proc=6.5ms (opt=2.0ms), e2e(akuisisi->publish)=24.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.644213776] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=22.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.717622394] [bspline_deskew_node]: [OK] Deskewing selesai: 506 titik, proc=7.4ms (opt=2.8ms), e2e(akuisisi->publish)=2.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.811878159] [bspline_deskew_node]: [OK] Deskewing selesai: 513 titik, proc=6.7ms (opt=2.1ms), e2e(akuisisi->publish)=1.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.940308976] [bspline_deskew_node]: [OK] Deskewing selesai: 495 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=23.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872131.949716279] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=15.0 p99=16.2 max=16.9
+opt_ms: mean=2.3 med=2.0 p95=3.9 p99=5.1 max=5.4
+queue_ms: mean=24.6 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-12.8 med=-14.5 p95=-0.7 p99=0.3 max=0.3
+e2e_ms: mean=14.6 med=12.2 p95=34.8 p99=47.6 max=49.9
+e2e_start_ms: mean=114.0 med=111.4 p95=134.1 p99=148.0 max=149.9
+e2e_raw_ms: mean=11.8 med=10.0 p95=23.9 p99=24.9 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.4 med=-10.1 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=32 rss_mb=78 period_ms=102.1
+counters scans_rx=340 scans_done=340 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=339 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.997 reasons=-
+[INFO] [1796872132.013832002] [bspline_deskew_node]: [OK] Deskewing selesai: 494 titik, proc=7.1ms (opt=1.7ms), e2e(akuisisi->publish)=4.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872132.127025205] [bspline_deskew_node]: [OK] Deskewing selesai: 492 titik, proc=8.9ms (opt=2.0ms), e2e(akuisisi->publish)=27.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872132.219909244] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=6.7ms (opt=1.9ms), e2e(akuisisi->publish)=0.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872132.348768396] [bspline_deskew_node]: [OK] Deskewing selesai: 504 titik, proc=7.5ms (opt=3.1ms), e2e(akuisisi->publish)=23.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872132.433206320] [bspline_deskew_node]: [OK] Deskewing selesai: 516 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=28.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872132.513846142] [bspline_deskew_node]: [OK] Deskewing selesai: 509 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=1.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872132.643815889] [bspline_deskew_node]: [OK] Deskewing selesai: 508 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=24.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872132.716729135] [bspline_deskew_node]: [OK] Deskewing selesai: 496 titik, proc=7.1ms (opt=2.8ms), e2e(akuisisi->publish)=5.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872132.809609545] [bspline_deskew_node]: [OK] Deskewing selesai: 511 titik, proc=7.8ms (opt=1.8ms), e2e(akuisisi->publish)=3.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872132.921353003] [bspline_deskew_node]: [OK] Deskewing selesai: 498 titik, proc=7.9ms (opt=2.0ms), e2e(akuisisi->publish)=1.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.013269744] [bspline_deskew_node]: [OK] Deskewing selesai: 517 titik, proc=7.5ms (opt=3.0ms), e2e(akuisisi->publish)=7.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.125362444] [bspline_deskew_node]: [OK] Deskewing selesai: 520 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=5.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.215871106] [bspline_deskew_node]: [OK] Deskewing selesai: 522 titik, proc=6.6ms (opt=1.8ms), e2e(akuisisi->publish)=2.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.314656253] [bspline_deskew_node]: [OK] Deskewing selesai: 513 titik, proc=6.2ms (opt=1.8ms), e2e(akuisisi->publish)=0.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.420933235] [bspline_deskew_node]: [OK] Deskewing selesai: 522 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=6.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.515031685] [bspline_deskew_node]: [OK] Deskewing selesai: 509 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=4.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.626746162] [bspline_deskew_node]: [OK] Deskewing selesai: 523 titik, proc=8.5ms (opt=1.9ms), e2e(akuisisi->publish)=27.4ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872133.629053131] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872133.717804937] [bspline_deskew_node]: [OK] Deskewing selesai: 518 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=8.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.810418549] [bspline_deskew_node]: [OK] Deskewing selesai: 515 titik, proc=7.7ms (opt=2.0ms), e2e(akuisisi->publish)=6.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.921597729] [bspline_deskew_node]: [OK] Deskewing selesai: 516 titik, proc=7.6ms (opt=2.0ms), e2e(akuisisi->publish)=3.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872133.930959864] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.9 p99=16.1 max=16.9
+opt_ms: mean=2.3 med=2.0 p95=3.9 p99=5.1 max=5.4
+queue_ms: mean=24.7 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-13.2 med=-15.1 p95=-0.7 p99=0.3 max=0.3
+e2e_ms: mean=14.3 med=11.6 p95=34.5 p99=47.5 max=49.9
+e2e_start_ms: mean=113.7 med=111.1 p95=132.9 p99=147.6 max=149.9
+e2e_raw_ms: mean=11.6 med=9.5 p95=24.2 p99=24.9 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.2 med=-10.1 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=360 scans_done=360 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=359 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.997 reasons=-
+[INFO] [1796872134.015124677] [bspline_deskew_node]: [OK] Deskewing selesai: 520 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=2.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872134.127250618] [bspline_deskew_node]: [OK] Deskewing selesai: 531 titik, proc=8.2ms (opt=2.0ms), e2e(akuisisi->publish)=32.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872134.218002096] [bspline_deskew_node]: [OK] Deskewing selesai: 527 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=5.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872134.315347054] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=7.0ms (opt=1.9ms), e2e(akuisisi->publish)=3.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872134.422494853] [bspline_deskew_node]: [OK] Deskewing selesai: 546 titik, proc=7.0ms (opt=2.1ms), e2e(akuisisi->publish)=9.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872134.514373945] [bspline_deskew_node]: [OK] Deskewing selesai: 527 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=7.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872134.626902128] [bspline_deskew_node]: [OK] Deskewing selesai: 546 titik, proc=8.9ms (opt=1.9ms), e2e(akuisisi->publish)=30.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872134.718056514] [bspline_deskew_node]: [OK] Deskewing selesai: 527 titik, proc=7.8ms (opt=3.2ms), e2e(akuisisi->publish)=2.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872134.810208144] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=6.7ms (opt=1.8ms), e2e(akuisisi->publish)=8.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872134.923473588] [bspline_deskew_node]: [OK] Deskewing selesai: 538 titik, proc=7.2ms (opt=2.1ms), e2e(akuisisi->publish)=6.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.013730694] [bspline_deskew_node]: [OK] Deskewing selesai: 537 titik, proc=7.3ms (opt=1.8ms), e2e(akuisisi->publish)=4.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.127651770] [bspline_deskew_node]: [OK] Deskewing selesai: 524 titik, proc=10.0ms (opt=2.0ms), e2e(akuisisi->publish)=35.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.218048710] [bspline_deskew_node]: [OK] Deskewing selesai: 531 titik, proc=7.6ms (opt=3.0ms), e2e(akuisisi->publish)=8.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.309752357] [bspline_deskew_node]: [OK] Deskewing selesai: 510 titik, proc=6.2ms (opt=1.8ms), e2e(akuisisi->publish)=6.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.432359585] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=7.4ms (opt=1.9ms), e2e(akuisisi->publish)=28.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.514137372] [bspline_deskew_node]: [OK] Deskewing selesai: 519 titik, proc=7.7ms (opt=1.8ms), e2e(akuisisi->publish)=9.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.627011945] [bspline_deskew_node]: [OK] Deskewing selesai: 517 titik, proc=9.6ms (opt=2.0ms), e2e(akuisisi->publish)=32.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.718014794] [bspline_deskew_node]: [OK] Deskewing selesai: 525 titik, proc=7.6ms (opt=3.1ms), e2e(akuisisi->publish)=5.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.810489147] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=3.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.922250976] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=9.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872135.929302661] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.9 p99=16.0 max=16.9
+opt_ms: mean=2.3 med=2.0 p95=3.9 p99=5.0 max=5.4
+queue_ms: mean=24.7 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-13.5 med=-15.5 p95=-0.8 p99=0.3 max=0.3
+e2e_ms: mean=14.2 med=11.1 p95=34.5 p99=47.5 max=49.9
+e2e_start_ms: mean=113.6 med=110.6 p95=132.9 p99=147.2 max=149.9
+e2e_raw_ms: mean=11.3 med=9.2 p95=24.2 p99=25.8 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.2 med=-10.2 p95=0.9 p99=1.7 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=11 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=380 scans_done=380 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=379 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.997 reasons=-
+[INFO] [1796872136.014816144] [bspline_deskew_node]: [OK] Deskewing selesai: 519 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=7.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872136.136941259] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=30.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872136.219065604] [bspline_deskew_node]: [OK] Deskewing selesai: 532 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=10.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872136.311074178] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=7.8ms (opt=1.8ms), e2e(akuisisi->publish)=8.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872136.422190672] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=7.6ms (opt=3.0ms), e2e(akuisisi->publish)=6.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872136.514279209] [bspline_deskew_node]: [OK] Deskewing selesai: 538 titik, proc=7.3ms (opt=1.8ms), e2e(akuisisi->publish)=4.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872136.626948744] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=35.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872136.717565833] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=6.3ms (opt=1.8ms), e2e(akuisisi->publish)=8.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872136.810888169] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=5.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872136.921251365] [bspline_deskew_node]: [OK] Deskewing selesai: 544 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=3.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.013538921] [bspline_deskew_node]: [OK] Deskewing selesai: 540 titik, proc=7.3ms (opt=2.9ms), e2e(akuisisi->publish)=9.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.126893180] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=8.6ms (opt=2.0ms), e2e(akuisisi->publish)=32.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.217315694] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=5.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.314860264] [bspline_deskew_node]: [OK] Deskewing selesai: 546 titik, proc=6.4ms (opt=1.8ms), e2e(akuisisi->publish)=3.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.421000449] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=9.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.513328524] [bspline_deskew_node]: [OK] Deskewing selesai: 540 titik, proc=7.6ms (opt=2.1ms), e2e(akuisisi->publish)=7.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.625878762] [bspline_deskew_node]: [OK] Deskewing selesai: 532 titik, proc=8.7ms (opt=1.9ms), e2e(akuisisi->publish)=30.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.716741388] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=7.3ms (opt=1.7ms), e2e(akuisisi->publish)=2.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.809110130] [bspline_deskew_node]: [OK] Deskewing selesai: 525 titik, proc=7.0ms (opt=1.7ms), e2e(akuisisi->publish)=8.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.920162272] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=6.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872137.931690635] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.8 p99=16.0 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.8 p99=5.0 max=5.4
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-13.7 med=-15.9 p95=-0.8 p99=0.3 max=0.3
+e2e_ms: mean=14.1 med=10.9 p95=34.5 p99=47.4 max=49.9
+e2e_start_ms: mean=113.5 med=110.1 p95=132.9 p99=146.8 max=149.9
+e2e_raw_ms: mean=11.2 med=8.9 p95=24.2 p99=28.9 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.3 med=-10.3 p95=0.8 p99=1.7 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=400 scans_done=400 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=0 ok=399 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.998 reasons=-
+[INFO] [1796872138.013073978] [bspline_deskew_node]: [OK] Deskewing selesai: 527 titik, proc=6.6ms (opt=1.8ms), e2e(akuisisi->publish)=4.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872138.124872603] [bspline_deskew_node]: [OK] Deskewing selesai: 519 titik, proc=8.6ms (opt=1.9ms), e2e(akuisisi->publish)=27.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872138.216832770] [bspline_deskew_node]: [OK] Deskewing selesai: 522 titik, proc=7.7ms (opt=3.1ms), e2e(akuisisi->publish)=8.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872138.309539012] [bspline_deskew_node]: [OK] Deskewing selesai: 511 titik, proc=6.1ms (opt=1.8ms), e2e(akuisisi->publish)=5.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872138.420482154] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=4.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872138.512497746] [bspline_deskew_node]: [OK] Deskewing selesai: 531 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=9.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872138.624671947] [bspline_deskew_node]: [OK] Deskewing selesai: 540 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=7.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872138.716158482] [bspline_deskew_node]: [OK] Deskewing selesai: 527 titik, proc=7.8ms (opt=1.8ms), e2e(akuisisi->publish)=5.2ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872138.718513210] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872138.809667393] [bspline_deskew_node]: [OK] Deskewing selesai: 516 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=3.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872138.919847607] [bspline_deskew_node]: [OK] Deskewing selesai: 530 titik, proc=7.5ms (opt=2.0ms), e2e(akuisisi->publish)=9.0ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872138.924968287] [bspline_deskew_node]: Scan dilewati: SCAN_BAD_ANGLE
+[INFO] [1796872139.012303960] [bspline_deskew_node]: [OK] Deskewing selesai: 546 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=7.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872139.124582975] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=4.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872139.215753954] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=2.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872139.315012862] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=6.5ms (opt=2.0ms), e2e(akuisisi->publish)=0.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872139.419032504] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=7.8ms (opt=1.8ms), e2e(akuisisi->publish)=6.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872139.510960337] [bspline_deskew_node]: [OK] Deskewing selesai: 524 titik, proc=7.4ms (opt=1.9ms), e2e(akuisisi->publish)=4.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872139.622223850] [bspline_deskew_node]: [OK] Deskewing selesai: 530 titik, proc=7.6ms (opt=3.0ms), e2e(akuisisi->publish)=2.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872139.714142331] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=7.1ms (opt=1.7ms), e2e(akuisisi->publish)=8.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872139.827935814] [bspline_deskew_node]: [OK] Deskewing selesai: 552 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=30.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872139.836716781] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.8 p99=16.0 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.8 p99=5.0 max=5.4
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.0 med=-16.2 p95=-0.8 p99=0.3 max=0.3
+e2e_ms: mean=13.8 med=10.0 p95=34.0 p99=47.4 max=49.9
+e2e_start_ms: mean=113.2 med=109.6 p95=132.7 p99=146.6 max=149.9
+e2e_raw_ms: mean=10.9 med=8.6 p95=24.0 p99=28.2 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.3 med=-10.3 p95=0.7 p99=1.6 max=1.7
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=420 scans_done=420 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=1 ok=418 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.995 reasons=-
+[INFO] [1796872139.918708773] [bspline_deskew_node]: [OK] Deskewing selesai: 542 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=4.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.014900969] [bspline_deskew_node]: [OK] Deskewing selesai: 549 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=1.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.124394700] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=8.5ms (opt=3.2ms), e2e(akuisisi->publish)=7.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.214641917] [bspline_deskew_node]: [OK] Deskewing selesai: 544 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=5.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.328231029] [bspline_deskew_node]: [OK] Deskewing selesai: 543 titik, proc=8.8ms (opt=2.1ms), e2e(akuisisi->publish)=28.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.418425839] [bspline_deskew_node]: [OK] Deskewing selesai: 543 titik, proc=7.0ms (opt=2.0ms), e2e(akuisisi->publish)=8.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.510827784] [bspline_deskew_node]: [OK] Deskewing selesai: 542 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=6.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.623774412] [bspline_deskew_node]: [OK] Deskewing selesai: 547 titik, proc=8.6ms (opt=3.3ms), e2e(akuisisi->publish)=4.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.714821206] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=8.0ms (opt=1.9ms), e2e(akuisisi->publish)=10.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.828223095] [bspline_deskew_node]: [OK] Deskewing selesai: 543 titik, proc=8.4ms (opt=2.1ms), e2e(akuisisi->publish)=33.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872140.918631442] [bspline_deskew_node]: [OK] Deskewing selesai: 538 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=6.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.010286608] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=12.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.122688364] [bspline_deskew_node]: [OK] Deskewing selesai: 545 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=10.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.214413086] [bspline_deskew_node]: [OK] Deskewing selesai: 522 titik, proc=7.7ms (opt=2.0ms), e2e(akuisisi->publish)=7.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.326377341] [bspline_deskew_node]: [OK] Deskewing selesai: 548 titik, proc=8.9ms (opt=2.0ms), e2e(akuisisi->publish)=31.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.417692691] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=7.6ms (opt=3.1ms), e2e(akuisisi->publish)=11.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.512145790] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=8.7ms (opt=2.1ms), e2e(akuisisi->publish)=9.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.620753814] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=6.6ms (opt=1.9ms), e2e(akuisisi->publish)=7.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.713680520] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=5.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.828109523] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=9.9ms (opt=2.2ms), e2e(akuisisi->publish)=36.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872141.836341322] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.8 p99=16.0 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.8 p99=5.0 max=5.4
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.1 med=-16.4 p95=-0.8 p99=0.3 max=0.3
+e2e_ms: mean=13.8 med=9.9 p95=34.0 p99=47.4 max=49.9
+e2e_start_ms: mean=113.2 med=109.4 p95=132.7 p99=146.4 max=149.9
+e2e_raw_ms: mean=10.8 med=8.4 p95=23.9 p99=27.4 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.5 med=-10.5 p95=0.6 p99=1.6 max=1.6
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=440 scans_done=440 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=1 ok=438 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.995 reasons=-
+[INFO] [1796872141.917575905] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=7.5ms (opt=3.0ms), e2e(akuisisi->publish)=9.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.009926609] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=6.2ms (opt=1.8ms), e2e(akuisisi->publish)=6.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.120116934] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=6.3ms (opt=1.8ms), e2e(akuisisi->publish)=4.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.214565626] [bspline_deskew_node]: [OK] Deskewing selesai: 545 titik, proc=8.2ms (opt=1.9ms), e2e(akuisisi->publish)=2.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.326587066] [bspline_deskew_node]: [OK] Deskewing selesai: 548 titik, proc=9.1ms (opt=2.1ms), e2e(akuisisi->publish)=33.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.417656434] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=7.9ms (opt=2.9ms), e2e(akuisisi->publish)=6.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.509777008] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=6.5ms (opt=1.9ms), e2e(akuisisi->publish)=4.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.621551208] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=8.3ms (opt=2.0ms), e2e(akuisisi->publish)=2.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.714031931] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=8.2ms (opt=3.2ms), e2e(akuisisi->publish)=7.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.827316634] [bspline_deskew_node]: [OK] Deskewing selesai: 537 titik, proc=9.5ms (opt=1.9ms), e2e(akuisisi->publish)=30.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872142.915942070] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=6.8ms (opt=1.9ms), e2e(akuisisi->publish)=3.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872143.010425224] [bspline_deskew_node]: [OK] Deskewing selesai: 545 titik, proc=8.5ms (opt=1.9ms), e2e(akuisisi->publish)=9.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872143.121299107] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=7.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872143.213184939] [bspline_deskew_node]: [OK] Deskewing selesai: 542 titik, proc=7.3ms (opt=1.8ms), e2e(akuisisi->publish)=5.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872143.326915977] [bspline_deskew_node]: [OK] Deskewing selesai: 542 titik, proc=9.5ms (opt=2.1ms), e2e(akuisisi->publish)=36.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872143.417128676] [bspline_deskew_node]: [OK] Deskewing selesai: 553 titik, proc=7.1ms (opt=2.0ms), e2e(akuisisi->publish)=8.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872143.510119826] [bspline_deskew_node]: [OK] Deskewing selesai: 541 titik, proc=9.0ms (opt=2.0ms), e2e(akuisisi->publish)=14.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872143.620676171] [bspline_deskew_node]: [OK] Deskewing selesai: 550 titik, proc=8.1ms (opt=1.9ms), e2e(akuisisi->publish)=12.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872143.713235172] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=8.1ms (opt=3.1ms), e2e(akuisisi->publish)=10.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872143.825463595] [bspline_deskew_node]: [OK] Deskewing selesai: 535 titik, proc=8.9ms (opt=1.9ms), e2e(akuisisi->publish)=33.3ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872143.828995327] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872143.834189118] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.9 p99=16.0 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.8 p99=5.0 max=5.4
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.3 med=-16.5 p95=-1.0 p99=0.2 max=0.3
+e2e_ms: mean=13.7 med=9.7 p95=34.0 p99=47.4 max=49.9
+e2e_start_ms: mean=113.1 med=109.2 p95=132.7 p99=146.2 max=149.9
+e2e_raw_ms: mean=10.6 med=8.4 p95=23.9 p99=26.6 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.3
+imu_lag_ms: mean=-10.5 med=-10.6 p95=0.5 p99=1.5 max=1.6
+rate_hz lidar=10.11 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=460 scans_done=460 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=1 ok=458 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+[INFO] [1796872143.917300854] [bspline_deskew_node]: [OK] Deskewing selesai: 551 titik, proc=7.3ms (opt=2.0ms), e2e(akuisisi->publish)=14.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.009299576] [bspline_deskew_node]: [OK] Deskewing selesai: 543 titik, proc=8.1ms (opt=2.0ms), e2e(akuisisi->publish)=12.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.120445440] [bspline_deskew_node]: [OK] Deskewing selesai: 544 titik, proc=8.1ms (opt=1.9ms), e2e(akuisisi->publish)=9.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.213550739] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=8.0ms (opt=3.0ms), e2e(akuisisi->publish)=7.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.323715768] [bspline_deskew_node]: [OK] Deskewing selesai: 536 titik, proc=6.4ms (opt=1.7ms), e2e(akuisisi->publish)=13.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.415568804] [bspline_deskew_node]: [OK] Deskewing selesai: 539 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=11.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.508744159] [bspline_deskew_node]: [OK] Deskewing selesai: 534 titik, proc=8.0ms (opt=3.1ms), e2e(akuisisi->publish)=9.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.619034651] [bspline_deskew_node]: [OK] Deskewing selesai: 543 titik, proc=7.6ms (opt=2.2ms), e2e(akuisisi->publish)=7.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.712845044] [bspline_deskew_node]: [OK] Deskewing selesai: 550 titik, proc=7.4ms (opt=2.0ms), e2e(akuisisi->publish)=13.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.824399854] [bspline_deskew_node]: [OK] Deskewing selesai: 524 titik, proc=7.3ms (opt=2.1ms), e2e(akuisisi->publish)=10.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872144.916043853] [bspline_deskew_node]: [OK] Deskewing selesai: 526 titik, proc=8.4ms (opt=1.9ms), e2e(akuisisi->publish)=8.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.009805431] [bspline_deskew_node]: [OK] Deskewing selesai: 520 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=6.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.118557715] [bspline_deskew_node]: [OK] Deskewing selesai: 510 titik, proc=7.5ms (opt=2.9ms), e2e(akuisisi->publish)=4.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.210361807] [bspline_deskew_node]: [OK] Deskewing selesai: 528 titik, proc=6.4ms (opt=1.8ms), e2e(akuisisi->publish)=10.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.320753318] [bspline_deskew_node]: [OK] Deskewing selesai: 525 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=8.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.414219173] [bspline_deskew_node]: [OK] Deskewing selesai: 516 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=6.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.526478967] [bspline_deskew_node]: [OK] Deskewing selesai: 521 titik, proc=9.4ms (opt=2.0ms), e2e(akuisisi->publish)=37.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.618001169] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=8.1ms (opt=3.1ms), e2e(akuisisi->publish)=9.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.709943261] [bspline_deskew_node]: [OK] Deskewing selesai: 502 titik, proc=6.3ms (opt=1.8ms), e2e(akuisisi->publish)=7.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.822617759] [bspline_deskew_node]: [OK] Deskewing selesai: 508 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=13.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872145.830875207] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.8 p99=16.0 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.7 p99=5.0 max=5.4
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.3 med=-16.4 p95=-1.1 p99=0.2 max=0.3
+e2e_ms: mean=13.6 med=9.8 p95=34.0 p99=47.4 max=49.9
+e2e_start_ms: mean=113.0 med=109.3 p95=132.6 p99=146.0 max=149.9
+e2e_raw_ms: mean=10.6 med=8.5 p95=23.9 p99=25.8 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.4
+imu_lag_ms: mean=-10.7 med=-10.7 p95=0.3 p99=1.4 max=1.4
+rate_hz lidar=10.10 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=480 scans_done=480 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=1 ok=478 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+[INFO] [1796872145.914027461] [bspline_deskew_node]: [OK] Deskewing selesai: 510 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=11.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.027023886] [bspline_deskew_node]: [OK] Deskewing selesai: 507 titik, proc=7.8ms (opt=1.9ms), e2e(akuisisi->publish)=34.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.118233125] [bspline_deskew_node]: [OK] Deskewing selesai: 513 titik, proc=6.9ms (opt=2.0ms), e2e(akuisisi->publish)=15.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.211023756] [bspline_deskew_node]: [OK] Deskewing selesai: 510 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=12.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.321769416] [bspline_deskew_node]: [OK] Deskewing selesai: 514 titik, proc=7.5ms (opt=3.1ms), e2e(akuisisi->publish)=10.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.414174157] [bspline_deskew_node]: [OK] Deskewing selesai: 517 titik, proc=7.4ms (opt=1.9ms), e2e(akuisisi->publish)=8.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.527582157] [bspline_deskew_node]: [OK] Deskewing selesai: 523 titik, proc=8.0ms (opt=2.0ms), e2e(akuisisi->publish)=31.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.617740504] [bspline_deskew_node]: [OK] Deskewing selesai: 507 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=12.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.710013042] [bspline_deskew_node]: [OK] Deskewing selesai: 506 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=10.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.821908390] [bspline_deskew_node]: [OK] Deskewing selesai: 506 titik, proc=7.9ms (opt=2.0ms), e2e(akuisisi->publish)=8.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872146.913707630] [bspline_deskew_node]: [OK] Deskewing selesai: 494 titik, proc=7.7ms (opt=3.0ms), e2e(akuisisi->publish)=6.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.027101870] [bspline_deskew_node]: [OK] Deskewing selesai: 508 titik, proc=8.7ms (opt=2.0ms), e2e(akuisisi->publish)=36.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.117594792] [bspline_deskew_node]: [OK] Deskewing selesai: 503 titik, proc=6.8ms (opt=2.0ms), e2e(akuisisi->publish)=9.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.210026089] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=8.1ms (opt=1.8ms), e2e(akuisisi->publish)=7.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.320412822] [bspline_deskew_node]: [OK] Deskewing selesai: 492 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=5.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.413091213] [bspline_deskew_node]: [OK] Deskewing selesai: 484 titik, proc=7.8ms (opt=3.0ms), e2e(akuisisi->publish)=11.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.526470861] [bspline_deskew_node]: [OK] Deskewing selesai: 486 titik, proc=9.8ms (opt=1.8ms), e2e(akuisisi->publish)=34.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.613923812] [bspline_deskew_node]: [OK] Deskewing selesai: 491 titik, proc=5.5ms (opt=1.5ms), e2e(akuisisi->publish)=7.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.709537524] [bspline_deskew_node]: [OK] Deskewing selesai: 491 titik, proc=8.2ms (opt=2.0ms), e2e(akuisisi->publish)=12.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.820156610] [bspline_deskew_node]: [OK] Deskewing selesai: 482 titik, proc=7.4ms (opt=1.9ms), e2e(akuisisi->publish)=11.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872147.829373319] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.8 p99=16.0 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.7 p99=5.0 max=5.4
+queue_ms: mean=24.9 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.3 med=-16.2 p95=-1.1 p99=0.2 max=0.3
+e2e_ms: mean=13.7 med=9.9 p95=34.5 p99=47.4 max=49.9
+e2e_start_ms: mean=113.1 med=109.4 p95=132.9 p99=145.8 max=149.9
+e2e_raw_ms: mean=10.6 med=8.6 p95=23.8 p99=25.0 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.4
+imu_lag_ms: mean=-10.8 med=-10.8 p95=0.3 p99=1.3 max=1.7
+rate_hz lidar=10.11 imu=100.2 stepper=40.0 | max_gap_ms lidar=102 imu=11 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.0
+counters scans_rx=500 scans_done=500 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=1 ok=498 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+[INFO] [1796872147.912401684] [bspline_deskew_node]: [OK] Deskewing selesai: 476 titik, proc=6.1ms (opt=1.8ms), e2e(akuisisi->publish)=8.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.024731719] [bspline_deskew_node]: [OK] Deskewing selesai: 490 titik, proc=7.9ms (opt=2.0ms), e2e(akuisisi->publish)=14.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.118036629] [bspline_deskew_node]: [OK] Deskewing selesai: 495 titik, proc=7.6ms (opt=3.1ms), e2e(akuisisi->publish)=12.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.208639551] [bspline_deskew_node]: [OK] Deskewing selesai: 473 titik, proc=7.4ms (opt=3.1ms), e2e(akuisisi->publish)=10.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.320321195] [bspline_deskew_node]: [OK] Deskewing selesai: 483 titik, proc=7.7ms (opt=2.0ms), e2e(akuisisi->publish)=16.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.412643214] [bspline_deskew_node]: [OK] Deskewing selesai: 485 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=14.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.522562168] [bspline_deskew_node]: [OK] Deskewing selesai: 489 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=11.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.615511911] [bspline_deskew_node]: [OK] Deskewing selesai: 477 titik, proc=7.4ms (opt=1.9ms), e2e(akuisisi->publish)=9.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.708371172] [bspline_deskew_node]: [OK] Deskewing selesai: 482 titik, proc=7.9ms (opt=3.0ms), e2e(akuisisi->publish)=15.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.820174649] [bspline_deskew_node]: [OK] Deskewing selesai: 487 titik, proc=8.1ms (opt=2.4ms), e2e(akuisisi->publish)=13.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872148.910421496] [bspline_deskew_node]: [OK] Deskewing selesai: 477 titik, proc=6.2ms (opt=1.9ms), e2e(akuisisi->publish)=11.5ms, opt=lm iter=0 cost_opt=0.0000
+[WARN] [1796872148.913719190] [bspline_deskew_node]: Inisialisasi knot memakai gyro di luar cakupan sampel (np.interp mengunci di ujung) — ditangani di P1.
+[INFO] [1796872149.023814811] [bspline_deskew_node]: [OK] Deskewing selesai: 493 titik, proc=6.7ms (opt=2.0ms), e2e(akuisisi->publish)=9.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872149.115050402] [bspline_deskew_node]: [OK] Deskewing selesai: 504 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=15.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872149.226731490] [bspline_deskew_node]: [OK] Deskewing selesai: 492 titik, proc=8.5ms (opt=2.0ms), e2e(akuisisi->publish)=37.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872149.318172414] [bspline_deskew_node]: [OK] Deskewing selesai: 494 titik, proc=7.9ms (opt=3.0ms), e2e(akuisisi->publish)=10.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872149.409986672] [bspline_deskew_node]: [OK] Deskewing selesai: 495 titik, proc=6.6ms (opt=1.8ms), e2e(akuisisi->publish)=8.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872149.523686544] [bspline_deskew_node]: [OK] Deskewing selesai: 496 titik, proc=7.2ms (opt=2.1ms), e2e(akuisisi->publish)=14.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872149.613865316] [bspline_deskew_node]: [OK] Deskewing selesai: 489 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=12.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872149.727333335] [bspline_deskew_node]: [OK] Deskewing selesai: 513 titik, proc=9.4ms (opt=2.0ms), e2e(akuisisi->publish)=35.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872149.817359533] [bspline_deskew_node]: [OK] Deskewing selesai: 513 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=8.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872149.824584830] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.9 med=12.7 p95=14.8 p99=16.0 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.7 p99=5.0 max=5.4
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.4 med=-16.1 p95=-1.1 p99=0.2 max=0.3
+e2e_ms: mean=13.7 med=10.1 p95=34.5 p99=45.4 max=49.9
+e2e_start_ms: mean=113.1 med=109.7 p95=132.8 p99=145.8 max=149.9
+e2e_raw_ms: mean=10.6 med=8.8 p95=23.8 p99=24.9 max=45.3
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.4
+imu_lag_ms: mean=-10.5 med=-10.7 p95=1.0 p99=1.6 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.1
+counters scans_rx=520 scans_done=520 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=1 ok=518 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+[INFO] [1796872149.909714460] [bspline_deskew_node]: [OK] Deskewing selesai: 496 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=14.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.020922269] [bspline_deskew_node]: [OK] Deskewing selesai: 506 titik, proc=7.9ms (opt=1.9ms), e2e(akuisisi->publish)=11.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.113437289] [bspline_deskew_node]: [OK] Deskewing selesai: 510 titik, proc=7.6ms (opt=3.1ms), e2e(akuisisi->publish)=9.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.225243192] [bspline_deskew_node]: [OK] Deskewing selesai: 520 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=7.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.315767577] [bspline_deskew_node]: [OK] Deskewing selesai: 491 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=13.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.408840598] [bspline_deskew_node]: [OK] Deskewing selesai: 508 titik, proc=7.4ms (opt=1.8ms), e2e(akuisisi->publish)=11.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.520100759] [bspline_deskew_node]: [OK] Deskewing selesai: 489 titik, proc=7.6ms (opt=2.0ms), e2e(akuisisi->publish)=9.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.612042388] [bspline_deskew_node]: [OK] Deskewing selesai: 486 titik, proc=7.5ms (opt=3.0ms), e2e(akuisisi->publish)=15.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.724960146] [bspline_deskew_node]: [OK] Deskewing selesai: 501 titik, proc=8.2ms (opt=2.0ms), e2e(akuisisi->publish)=13.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.815420920] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=6.4ms (opt=1.9ms), e2e(akuisisi->publish)=10.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872150.907800050] [bspline_deskew_node]: [OK] Deskewing selesai: 480 titik, proc=5.9ms (opt=1.8ms), e2e(akuisisi->publish)=8.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.019806972] [bspline_deskew_node]: [OK] Deskewing selesai: 471 titik, proc=7.4ms (opt=1.9ms), e2e(akuisisi->publish)=14.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.111942324] [bspline_deskew_node]: [OK] Deskewing selesai: 481 titik, proc=7.4ms (opt=3.0ms), e2e(akuisisi->publish)=12.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.224837934] [bspline_deskew_node]: [OK] Deskewing selesai: 474 titik, proc=8.5ms (opt=3.0ms), e2e(akuisisi->publish)=10.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.315219633] [bspline_deskew_node]: [OK] Deskewing selesai: 479 titik, proc=7.6ms (opt=1.9ms), e2e(akuisisi->publish)=8.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.407880746] [bspline_deskew_node]: [OK] Deskewing selesai: 470 titik, proc=7.3ms (opt=3.0ms), e2e(akuisisi->publish)=13.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.518625628] [bspline_deskew_node]: [OK] Deskewing selesai: 490 titik, proc=7.5ms (opt=3.0ms), e2e(akuisisi->publish)=11.8ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.610069774] [bspline_deskew_node]: [OK] Deskewing selesai: 475 titik, proc=6.3ms (opt=1.9ms), e2e(akuisisi->publish)=9.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.722104401] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=6.2ms (opt=1.8ms), e2e(akuisisi->publish)=15.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.814964514] [bspline_deskew_node]: [OK] Deskewing selesai: 483 titik, proc=7.8ms (opt=2.0ms), e2e(akuisisi->publish)=13.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872151.823847815] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.8 med=12.7 p95=14.7 p99=15.8 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.3 p99=4.9 max=5.4
+queue_ms: mean=24.8 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.3 med=-15.8 p95=-1.2 p99=0.1 max=0.3
+e2e_ms: mean=13.5 med=10.2 p95=34.4 p99=45.4 max=49.9
+e2e_start_ms: mean=112.9 med=109.7 p95=132.6 p99=144.3 max=149.9
+e2e_raw_ms: mean=10.6 med=9.1 p95=23.8 p99=24.9 max=38.2
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=0.4
+imu_lag_ms: mean=-10.3 med=-10.0 p95=1.0 p99=1.7 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.1
+counters scans_rx=540 scans_done=540 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=1 ok=538 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+[INFO] [1796872151.927501030] [bspline_deskew_node]: [OK] Deskewing selesai: 488 titik, proc=9.2ms (opt=2.0ms), e2e(akuisisi->publish)=36.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.018336379] [bspline_deskew_node]: [OK] Deskewing selesai: 481 titik, proc=7.4ms (opt=3.0ms), e2e(akuisisi->publish)=9.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.110819120] [bspline_deskew_node]: [OK] Deskewing selesai: 499 titik, proc=6.5ms (opt=2.0ms), e2e(akuisisi->publish)=15.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.222636357] [bspline_deskew_node]: [OK] Deskewing selesai: 473 titik, proc=6.7ms (opt=2.1ms), e2e(akuisisi->publish)=13.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.314867228] [bspline_deskew_node]: [OK] Deskewing selesai: 485 titik, proc=7.9ms (opt=2.0ms), e2e(akuisisi->publish)=10.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.426526649] [bspline_deskew_node]: [OK] Deskewing selesai: 464 titik, proc=8.6ms (opt=2.0ms), e2e(akuisisi->publish)=41.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.517976258] [bspline_deskew_node]: [OK] Deskewing selesai: 470 titik, proc=7.3ms (opt=3.0ms), e2e(akuisisi->publish)=14.4ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.610041406] [bspline_deskew_node]: [OK] Deskewing selesai: 458 titik, proc=7.2ms (opt=1.8ms), e2e(akuisisi->publish)=12.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.723588388] [bspline_deskew_node]: [OK] Deskewing selesai: 464 titik, proc=7.1ms (opt=2.0ms), e2e(akuisisi->publish)=10.3ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.814093606] [bspline_deskew_node]: [OK] Deskewing selesai: 460 titik, proc=7.4ms (opt=1.8ms), e2e(akuisisi->publish)=16.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872152.927320069] [bspline_deskew_node]: [OK] Deskewing selesai: 464 titik, proc=8.3ms (opt=1.9ms), e2e(akuisisi->publish)=39.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.017459416] [bspline_deskew_node]: [OK] Deskewing selesai: 469 titik, proc=6.2ms (opt=1.8ms), e2e(akuisisi->publish)=11.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.110457640] [bspline_deskew_node]: [OK] Deskewing selesai: 471 titik, proc=8.3ms (opt=2.0ms), e2e(akuisisi->publish)=9.7ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.220898485] [bspline_deskew_node]: [OK] Deskewing selesai: 470 titik, proc=7.6ms (opt=2.0ms), e2e(akuisisi->publish)=15.6ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.313873820] [bspline_deskew_node]: [OK] Deskewing selesai: 505 titik, proc=7.8ms (opt=2.4ms), e2e(akuisisi->publish)=13.5ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.425312074] [bspline_deskew_node]: [OK] Deskewing selesai: 481 titik, proc=8.2ms (opt=1.9ms), e2e(akuisisi->publish)=36.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.515718051] [bspline_deskew_node]: [OK] Deskewing selesai: 475 titik, proc=6.2ms (opt=1.9ms), e2e(akuisisi->publish)=17.0ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.609236629] [bspline_deskew_node]: [OK] Deskewing selesai: 484 titik, proc=7.7ms (opt=1.9ms), e2e(akuisisi->publish)=15.2ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.720396660] [bspline_deskew_node]: [OK] Deskewing selesai: 480 titik, proc=7.5ms (opt=1.9ms), e2e(akuisisi->publish)=13.1ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.814050350] [bspline_deskew_node]: [OK] Deskewing selesai: 482 titik, proc=8.1ms (opt=3.3ms), e2e(akuisisi->publish)=10.9ms, opt=lm iter=0 cost_opt=0.0000
+[INFO] [1796872153.823041577] [bspline_deskew_node]: PERF (jendela terakhir)
+proc_ms: mean=12.8 med=12.7 p95=14.7 p99=15.8 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.3 p99=4.9 max=5.4
+queue_ms: mean=24.9 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.1 med=-15.4 p95=-1.6 p99=-0.1 max=0.3
+e2e_ms: mean=13.8 med=10.9 p95=35.2 p99=45.4 max=49.9
+e2e_start_ms: mean=113.3 med=110.4 p95=134.1 p99=144.3 max=149.9
+e2e_raw_ms: mean=10.8 med=9.5 p95=23.4 p99=24.8 max=38.2
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=1.1
+imu_lag_ms: mean=-10.1 med=-10.1 p95=1.0 p99=1.7 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=33 rss_mb=78 period_ms=102.1
+counters scans_rx=560 scans_done=560 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=1 ok=558 imu_nostamp=0 imu_nonmono=0 pending_now=0
+non-OK reasons NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+[INFO] [1796872157.633721166] [bspline_deskew_node]: Node berhenti. Scan diterima=561 diproses=560 OK=558
+proc_ms: mean=12.8 med=12.7 p95=14.7 p99=15.8 max=16.9
+opt_ms: mean=2.2 med=2.0 p95=3.3 p99=4.9 max=5.4
+queue_ms: mean=24.9 med=25.0 p95=25.0 p99=25.1 max=50.0
+transport_ms: mean=-14.1 med=-15.4 p95=-1.6 p99=-0.1 max=0.3
+e2e_ms: mean=13.8 med=10.9 p95=35.2 p99=45.4 max=49.9
+e2e_start_ms: mean=113.3 med=110.4 p95=134.1 p99=144.3 max=149.9
+e2e_raw_ms: mean=10.8 med=9.5 p95=23.4 p99=24.8 max=38.2
+pub_ms: mean=0.2 med=0.2 p95=0.3 p99=0.3 max=1.1
+imu_lag_ms: mean=-10.2 med=-10.1 p95=1.0 p99=1.7 max=1.7
+rate_hz lidar=10.00 imu=100.3 stepper=40.0 | max_gap_ms lidar=102 imu=10 stepper=25
+cpu_pct=2 rss_mb=77 period_ms=102.1
+counters scans_rx=561 scans_done=560 dropped_pending=0 stale=0 missed_gap=0 invalid_or_rawonly=1 ok=558 imu_nostamp=0 imu_nonmono=0 pending_now=1
+non-OK reasons NO_VALID_RAYS=1 SCAN_BAD_ANGLE=1
+realtime_ok=True computational_ok=True deskew_valid_ok=True valid_rate=0.996 reasons=-
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423

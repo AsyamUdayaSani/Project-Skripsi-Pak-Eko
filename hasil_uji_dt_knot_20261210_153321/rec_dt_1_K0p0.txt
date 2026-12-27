@@ -1,0 +1,12 @@
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796891603.412397196] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796891603.412416102] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1796891603.418176099] [rosbag2_recorder]: Starting recording to '/home/raspitampan/skripsi_ws_asyam/hasil_uji_dt_knot_20261210_153321/out_dt_1_K0p0'
+[INFO] [1796891603.420668138] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796891603.421063181] [rosbag2_recorder]: Recording...
+[INFO] [1796891603.420699580] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1796891669.164246616] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1796891669.164456157] [rosbag2_recorder]: Pausing recording.
+[INFO] [1796891669.164539725] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796891669.165743530] [rosbag2_recorder]: Recording stopped
+[INFO] [1796891669.166828251] [rosbag2_recorder]: Event publisher thread: Exited
