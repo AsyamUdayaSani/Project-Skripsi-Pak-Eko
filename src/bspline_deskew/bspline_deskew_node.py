@@ -5,7 +5,7 @@ Fungsi matematis SE(3) dipertahankan untuk pengembangan lanjut, tetapi ESTIMASI 
 
 Implementasi sesuai proposal skripsi:
   "Optimasi Trajektori Continuous-Time Berbasis B-Spline untuk Deskewing
-   Point Cloud pada Sistem Rotating 2D LiDAR UAV Real-Time"
+   Point Cloud pada Sistem Rotating 2D LiDAR"
   Asyam Udaya Sani, FILKOM UB, 2026
 
 Referensi utama:
